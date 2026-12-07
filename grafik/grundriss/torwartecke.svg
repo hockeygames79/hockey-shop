@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="64" viewBox="0 0 192 64">
+  <!-- Torwart-Ecke von oben: Ausrüstung hängt an der Wand (oben) -->
+  <rect x="0" y="0" width="192" height="8" fill="#455a64"/>
+  <g stroke="#37474f" stroke-width="1"><line x1="0" y1="2.5" x2="192" y2="2.5"/><line x1="0" y1="5.5" x2="192" y2="5.5"/></g>
+  <rect x="2" y="8" width="188" height="28" rx="5" fill="#000" opacity="0.08"/>
+  <!-- Schoner-Paar 1: weiß/rot -->
+  <g>
+    <rect x="8" y="6" width="14" height="30" rx="5" fill="#000" opacity="0.2" transform="translate(1.5 1.5)"/>
+    <rect x="8" y="6" width="14" height="30" rx="5" fill="#fafafa" stroke="#cfd8dc" stroke-width="0.8"/>
+    <rect x="8" y="6" width="14" height="6" rx="3" fill="#e0e0e0"/>
+    <rect x="8" y="16" width="14" height="3" fill="#c62828"/><rect x="8" y="24" width="14" height="3" fill="#c62828"/>
+    <rect x="24" y="6" width="14" height="30" rx="5" fill="#000" opacity="0.2" transform="translate(1.5 1.5)"/>
+    <rect x="24" y="6" width="14" height="30" rx="5" fill="#fafafa" stroke="#cfd8dc" stroke-width="0.8"/>
+    <rect x="24" y="6" width="14" height="6" rx="3" fill="#e0e0e0"/>
+    <rect x="24" y="16" width="14" height="3" fill="#c62828"/><rect x="24" y="24" width="14" height="3" fill="#c62828"/>
+  </g>
+  <!-- Schoner-Paar 2: schwarz/blau -->
+  <g>
+    <rect x="44" y="6" width="14" height="30" rx="5" fill="#000" opacity="0.2" transform="translate(1.5 1.5)"/>
+    <rect x="44" y="6" width="14" height="30" rx="5" fill="#263238"/>
+    <rect x="44" y="6" width="14" height="6" rx="3" fill="#37474f"/>
+    <path d="M44 18 L58 14 L58 18 L44 22 Z" fill="#1e88e5"/><path d="M44 27 L58 23 L58 27 L44 31 Z" fill="#fafafa"/>
+    <rect x="60" y="6" width="14" height="30" rx="5" fill="#000" opacity="0.2" transform="translate(1.5 1.5)"/>
+    <rect x="60" y="6" width="14" height="30" rx="5" fill="#263238"/>
+    <rect x="60" y="6" width="14" height="6" rx="3" fill="#37474f"/>
+    <path d="M60 18 L74 14 L74 18 L60 22 Z" fill="#1e88e5"/><path d="M60 27 L74 23 L74 27 L60 31 Z" fill="#fafafa"/>
+  </g>
+  <!-- Fanghand -->
+  <g>
+    <ellipse cx="94" cy="20" rx="13" ry="13" fill="#000" opacity="0.2" transform="translate(1.5 1.5)"/>
+    <ellipse cx="94" cy="20" rx="13" ry="13" fill="#fafafa" stroke="#cfd8dc" stroke-width="0.8"/>
+    <path d="M86 12 Q94 6 102 12 L100 20 Q94 16 88 20 Z" fill="#c62828"/>
+    <g stroke="#795548" stroke-width="1.2" stroke-linecap="round"><line x1="90" y1="14" x2="90" y2="22"/><line x1="94" y1="12" x2="94" y2="22"/><line x1="98" y1="14" x2="98" y2="22"/><line x1="88" y1="18" x2="100" y2="18"/></g>
+    <rect x="88" y="27" width="12" height="6" rx="2" fill="#c62828"/>
+  </g>
+  <!-- Stockhand (Blocker) -->
+  <g>
+    <rect x="113" y="7" width="18" height="25" rx="3" fill="#000" opacity="0.2" transform="translate(1.5 1.5)"/>
+    <rect x="113" y="7" width="18" height="25" rx="3" fill="#fafafa" stroke="#cfd8dc" stroke-width="0.8"/>
+    <rect x="113" y="7" width="18" height="25" rx="3" fill="none" stroke="#c62828" stroke-width="2"/>
+    <path d="M116 26 L128 12" stroke="#1e88e5" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Masken: weiß mit blauem Design, schwarz mit rotem Design -->
+  <g>
+    <ellipse cx="146" cy="20" rx="10" ry="12.5" fill="#000" opacity="0.2" transform="translate(1.5 1.5)"/>
+    <ellipse cx="146" cy="20" rx="10" ry="12.5" fill="#f5f5f5" stroke="#cfd8dc" stroke-width="0.8"/>
+    <path d="M138 12 Q146 18 154 10 Q152 16 146 20 Q140 18 138 12 Z" fill="#1e88e5"/>
+    <g stroke="#546e7a" stroke-width="1.1"><line x1="140" y1="24" x2="152" y2="24"/><line x1="140" y1="28" x2="152" y2="28"/><line x1="143" y1="21" x2="143" y2="31"/><line x1="146" y1="21" x2="146" y2="32"/><line x1="149" y1="21" x2="149" y2="31"/></g>
+  </g>
+  <g>
+    <ellipse cx="172" cy="20" rx="10" ry="12.5" fill="#000" opacity="0.2" transform="translate(1.5 1.5)"/>
+    <ellipse cx="172" cy="20" rx="10" ry="12.5" fill="#212121"/>
+    <path d="M164 14 Q172 8 180 14 L178 18 Q172 14 166 18 Z" fill="#e53935"/>
+    <g stroke="#cfd8dc" stroke-width="1.1"><line x1="166" y1="24" x2="178" y2="24"/><line x1="166" y1="28" x2="178" y2="28"/><line x1="169" y1="21" x2="169" y2="31"/><line x1="172" y1="21" x2="172" y2="32"/><line x1="175" y1="21" x2="175" y2="31"/></g>
+  </g>
+  <!-- Haken -->
+  <g fill="#b0bec5"><circle cx="23" cy="5" r="1.5"/><circle cx="59" cy="5" r="1.5"/><circle cx="94" cy="5" r="1.5"/><circle cx="122" cy="5" r="1.5"/><circle cx="146" cy="5" r="1.5"/><circle cx="172" cy="5" r="1.5"/></g>
+</svg>

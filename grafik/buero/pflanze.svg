@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="36" height="100" viewBox="0 0 36 100">
+  <!--
+    Monstera im anthrazitfarbenen Keramiktopf, Grundfläche 36 × 26 px, etwa 1,4 m hoch.
+    (erzeugt von werkzeuge/buero_grafiken.py – nicht von Hand ändern)
+  -->
+  <defs>
+    <filter id="weich" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" /></filter>
+    <filter id="zart" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="0.9" /></filter>
+    <linearGradient id="topf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5d636a" /><stop offset="0.35" stop-color="#474c53" /><stop offset="1" stop-color="#1f2226" />
+    </linearGradient>
+    <linearGradient id="blatt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f9a4c" /><stop offset="0.6" stop-color="#2f6f35" /><stop offset="1" stop-color="#1f4f27" />
+    </linearGradient>
+    <linearGradient id="blattDunkel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a7c3b" /><stop offset="1" stop-color="#173d1e" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="19" cy="88" rx="13" ry="7" fill="#000" opacity="0.35" filter="url(#weich)" />
+  <path d="M17.1 69 Q15 52.5 12 30" fill="none" stroke="#3d7a3a" stroke-width="0.9" />
+  <path d="M19.05 69 Q21.5 50.5 25 26" fill="none" stroke="#3d7a3a" stroke-width="0.9" />
+  <path d="M17.85 69 Q17.5 46.5 17 18" fill="none" stroke="#3d7a3a" stroke-width="0.9" />
+  <path d="M16.65 69 Q13.5 58 9 41" fill="none" stroke="#3d7a3a" stroke-width="0.9" />
+  <path d="M19.35 69 Q22.5 57 27 39" fill="none" stroke="#3d7a3a" stroke-width="0.9" />
+  <path d="M18.3 69 Q19 54 20 33" fill="none" stroke="#3d7a3a" stroke-width="0.9" />
+  <path d="M17.4 69 Q16 60.5 14 46" fill="none" stroke="#3d7a3a" stroke-width="0.9" />
+  <g transform="translate(12 30) rotate(-38) scale(1 0.8)">
+    <path d="M0 -0.9 C-3.8249999999999997 0.9 -8.67 -1.8 -7.140000000000001 -7.5 C-5.865 -12 -2.295 -14.7 0 -15 C2.295 -14.7 5.865 -12 7.140000000000001 -7.5 C8.67 -1.8 3.8249999999999997 0.9 0 -0.9 Z M-7.27 -4.35 L-1.79 -3.15 L-7.27 -5.1 Z M7.27 -4.35 L1.79 -3.15 L7.27 -5.1 Z M-7.39 -7.35 L-1.79 -6.15 L-7.39 -8.1 Z M7.39 -7.35 L1.79 -6.15 L7.39 -8.1 Z M-6.24 -10.35 L-1.79 -9.15 L-6.24 -11.1 Z M6.24 -10.35 L1.79 -9.15 L6.24 -11.1 Z" fill="url(#blattDunkel)" fill-rule="evenodd" />
+    <path d="M0 0 Q0.64 -7.5 0 -14.25" fill="none" stroke="#9fd18f" stroke-width="0.45" opacity="0.6" />
+    <path d="M-1.28 -3.75 Q-4.08 -9 -0.64 -13.5" fill="none" stroke="#fff" stroke-width="0.8" opacity="0.12" />
+  </g>
+  <g transform="translate(25 26) rotate(32) scale(1 0.75)">
+    <path d="M0 -0.96 C-4.08 0.96 -9.248000000000001 -1.92 -7.6160000000000005 -8 C-6.256 -12.8 -2.448 -15.68 0 -16 C2.448 -15.68 6.256 -12.8 7.6160000000000005 -8 C9.248000000000001 -1.92 4.08 0.96 0 -0.96 Z M-7.76 -4.64 L-1.9 -3.36 L-7.76 -5.44 Z M7.76 -4.64 L1.9 -3.36 L7.76 -5.44 Z M-7.88 -7.84 L-1.9 -6.56 L-7.88 -8.64 Z M7.88 -7.84 L1.9 -6.56 L7.88 -8.64 Z M-6.66 -11.04 L-1.9 -9.76 L-6.66 -11.84 Z M6.66 -11.04 L1.9 -9.76 L6.66 -11.84 Z" fill="url(#blattDunkel)" fill-rule="evenodd" />
+    <path d="M0 0 Q0.68 -8 0 -15.2" fill="none" stroke="#9fd18f" stroke-width="0.45" opacity="0.6" />
+    <path d="M-1.36 -4 Q-4.35 -9.6 -0.68 -14.4" fill="none" stroke="#fff" stroke-width="0.8" opacity="0.12" />
+  </g>
+  <g transform="translate(17 18) rotate(6) scale(1 0.85)">
+    <path d="M0 -1.02 C-4.335 1.02 -9.826 -2.04 -8.092 -8.5 C-6.647 -13.6 -2.601 -16.66 0 -17 C2.601 -16.66 6.647 -13.6 8.092 -8.5 C9.826 -2.04 4.335 1.02 0 -1.02 Z M-8.24 -4.93 L-2.02 -3.57 L-8.24 -5.78 Z M8.24 -4.93 L2.02 -3.57 L8.24 -5.78 Z M-8.37 -8.33 L-2.02 -6.97 L-8.37 -9.18 Z M8.37 -8.33 L2.02 -6.97 L8.37 -9.18 Z M-7.07 -11.73 L-2.02 -10.37 L-7.07 -12.58 Z M7.07 -11.73 L2.02 -10.37 L7.07 -12.58 Z" fill="url(#blatt)" fill-rule="evenodd" />
+    <path d="M0 0 Q0.72 -8.5 0 -16.15" fill="none" stroke="#9fd18f" stroke-width="0.45" opacity="0.6" />
+    <path d="M-1.45 -4.25 Q-4.62 -10.2 -0.72 -15.3" fill="none" stroke="#fff" stroke-width="0.8" opacity="0.12" />
+  </g>
+  <path d="M6.5 68 L8.5 87 A9.5 6.375 0 0 0 27.5 87 L29.5 68 Z" fill="url(#topf)" />
+  <ellipse cx="18" cy="68" rx="11.5" ry="7.5" fill="#2d3136" />
+  <ellipse cx="18" cy="68" rx="11.5" ry="7.5" fill="none" stroke="#6a7178" stroke-width="0.9" />
+  <ellipse cx="18" cy="68.8" rx="10.3" ry="6.3" fill="#3b2a1d" />
+  <ellipse cx="16" cy="68.2" rx="3" ry="1.2" fill="#5a4130" opacity="0.6" />
+  <rect x="8.5" y="71" width="2" height="15" rx="1" fill="#fff" opacity="0.08" />
+  <g transform="translate(9 41) rotate(-62) scale(1 0.7)">
+    <path d="M0 -0.84 C-3.3149999999999995 0.84 -7.514 -1.68 -6.188 -7 C-5.082999999999999 -11.2 -1.9889999999999997 -13.72 0 -14 C1.9889999999999997 -13.72 5.082999999999999 -11.2 6.188 -7 C7.514 -1.68 3.3149999999999995 0.84 0 -0.84 Z M-6.3 -4.06 L-1.55 -2.94 L-6.3 -4.76 Z M6.3 -4.06 L1.55 -2.94 L6.3 -4.76 Z M-6.4 -6.86 L-1.55 -5.74 L-6.4 -7.56 Z M6.4 -6.86 L1.55 -5.74 L6.4 -7.56 Z M-5.41 -9.66 L-1.55 -8.54 L-5.41 -10.36 Z M5.41 -9.66 L1.55 -8.54 L5.41 -10.36 Z" fill="url(#blatt)" fill-rule="evenodd" />
+    <path d="M0 0 Q0.55 -7 0 -13.3" fill="none" stroke="#9fd18f" stroke-width="0.45" opacity="0.6" />
+    <path d="M-1.1 -3.5 Q-3.54 -8.4 -0.55 -12.6" fill="none" stroke="#fff" stroke-width="0.8" opacity="0.12" />
+  </g>
+  <g transform="translate(27 39) rotate(58) scale(1 0.72)">
+    <path d="M0 -0.84 C-3.57 0.84 -8.092 -1.68 -6.664000000000001 -7 C-5.474 -11.2 -2.142 -13.72 0 -14 C2.142 -13.72 5.474 -11.2 6.664000000000001 -7 C8.092 -1.68 3.57 0.84 0 -0.84 Z M-6.79 -4.06 L-1.67 -2.94 L-6.79 -4.76 Z M6.79 -4.06 L1.67 -2.94 L6.79 -4.76 Z M-6.9 -6.86 L-1.67 -5.74 L-6.9 -7.56 Z M6.9 -6.86 L1.67 -5.74 L6.9 -7.56 Z M-5.83 -9.66 L-1.67 -8.54 L-5.83 -10.36 Z M5.83 -9.66 L1.67 -8.54 L5.83 -10.36 Z" fill="url(#blatt)" fill-rule="evenodd" />
+    <path d="M0 0 Q0.6 -7 0 -13.3" fill="none" stroke="#9fd18f" stroke-width="0.45" opacity="0.6" />
+    <path d="M-1.19 -3.5 Q-3.81 -8.4 -0.6 -12.6" fill="none" stroke="#fff" stroke-width="0.8" opacity="0.12" />
+  </g>
+  <g transform="translate(20 33) rotate(18) scale(1 0.65)">
+    <path d="M0 -0.9 C-3.8249999999999997 0.9 -8.67 -1.8 -7.140000000000001 -7.5 C-5.865 -12 -2.295 -14.7 0 -15 C2.295 -14.7 5.865 -12 7.140000000000001 -7.5 C8.67 -1.8 3.8249999999999997 0.9 0 -0.9 Z M-7.27 -4.35 L-1.79 -3.15 L-7.27 -5.1 Z M7.27 -4.35 L1.79 -3.15 L7.27 -5.1 Z M-7.39 -7.35 L-1.79 -6.15 L-7.39 -8.1 Z M7.39 -7.35 L1.79 -6.15 L7.39 -8.1 Z M-6.24 -10.35 L-1.79 -9.15 L-6.24 -11.1 Z M6.24 -10.35 L1.79 -9.15 L6.24 -11.1 Z" fill="url(#blatt)" fill-rule="evenodd" />
+    <path d="M0 0 Q0.64 -7.5 0 -14.25" fill="none" stroke="#9fd18f" stroke-width="0.45" opacity="0.6" />
+    <path d="M-1.28 -3.75 Q-4.08 -9 -0.64 -13.5" fill="none" stroke="#fff" stroke-width="0.8" opacity="0.12" />
+  </g>
+  <g transform="translate(14 46) rotate(-20) scale(1 0.6)">
+    <path d="M0 -0.72 C-3.0599999999999996 0.72 -6.936 -1.44 -5.712 -6 C-4.692 -9.6 -1.8359999999999999 -11.76 0 -12 C1.8359999999999999 -11.76 4.692 -9.6 5.712 -6 C6.936 -1.44 3.0599999999999996 0.72 0 -0.72 Z M-5.82 -3.48 L-1.43 -2.52 L-5.82 -4.08 Z M5.82 -3.48 L1.43 -2.52 L5.82 -4.08 Z M-5.91 -5.88 L-1.43 -4.92 L-5.91 -6.48 Z M5.91 -5.88 L1.43 -4.92 L5.91 -6.48 Z M-4.99 -8.28 L-1.43 -7.32 L-4.99 -8.88 Z M4.99 -8.28 L1.43 -7.32 L4.99 -8.88 Z" fill="url(#blatt)" fill-rule="evenodd" />
+    <path d="M0 0 Q0.51 -6 0 -11.4" fill="none" stroke="#9fd18f" stroke-width="0.45" opacity="0.6" />
+    <path d="M-1.02 -3 Q-3.26 -7.2 -0.51 -10.8" fill="none" stroke="#fff" stroke-width="0.8" opacity="0.12" />
+  </g>
+</svg>

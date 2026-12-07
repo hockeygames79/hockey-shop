@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="64" viewBox="0 0 128 64">
+  <!-- Kasse von oben: Kunden stehen unten, Personal oben -->
+  <rect x="6" y="8" width="120" height="54" rx="7" fill="#000" opacity="0.18"/>
+  <rect x="3" y="4" width="120" height="54" rx="7" fill="#5d4037"/>
+  <rect x="5" y="6" width="116" height="44" rx="6" fill="#f3f0ea"/>
+  <rect x="5" y="6" width="116" height="4" rx="2" fill="#ffffff" opacity="0.7"/>
+  <!-- Theke vorn: rote Blende mit weißem Streifen -->
+  <rect x="3" y="49" width="120" height="9" rx="3" fill="#c62828"/>
+  <rect x="3" y="52" width="120" height="2" fill="#ffffff" opacity="0.85"/>
+  <!-- Kassensystem (Bildschirm zum Personal) -->
+  <rect x="13" y="10" width="36" height="26" rx="3" fill="#37474f"/>
+  <rect x="16" y="12" width="30" height="12" rx="2" fill="#0d47a1"/>
+  <rect x="18" y="14" width="26" height="8" rx="1" fill="#4fc3f7"/>
+  <g fill="#90a4ae"><rect x="17" y="27" width="5" height="3" rx="1"/><rect x="24" y="27" width="5" height="3" rx="1"/><rect x="31" y="27" width="5" height="3" rx="1"/><rect x="38" y="27" width="7" height="3" rx="1"/><rect x="17" y="31" width="5" height="3" rx="1"/><rect x="24" y="31" width="5" height="3" rx="1"/><rect x="31" y="31" width="14" height="3" rx="1"/></g>
+  <!-- Kartenterminal für Kunden -->
+  <rect x="55" y="31" width="13" height="17" rx="3" fill="#263238"/>
+  <rect x="57" y="33" width="9" height="5" rx="1" fill="#80deea"/>
+  <g fill="#b0bec5"><circle cx="58.5" cy="41" r="1"/><circle cx="61.5" cy="41" r="1"/><circle cx="64.5" cy="41" r="1"/><circle cx="58.5" cy="44" r="1"/><circle cx="61.5" cy="44" r="1"/><circle cx="64.5" cy="44" r="1"/></g>
+  <!-- Korb mit Tape-Rollen -->
+  <rect x="76" y="10" width="40" height="24" rx="4" fill="#8d6e63"/>
+  <rect x="78" y="12" width="36" height="20" rx="3" fill="#6d4c41"/>
+  <g>
+    <circle cx="84" cy="17" r="5" fill="#212121"/><circle cx="84" cy="17" r="2" fill="#6d4c41"/>
+    <circle cx="96" cy="17" r="5" fill="#fafafa" stroke="#bdbdbd" stroke-width="0.8"/><circle cx="96" cy="17" r="2" fill="#6d4c41"/>
+    <circle cx="108" cy="17" r="5" fill="#212121"/><circle cx="108" cy="17" r="2" fill="#6d4c41"/>
+    <circle cx="90" cy="27" r="5" fill="#fafafa" stroke="#bdbdbd" stroke-width="0.8"/><circle cx="90" cy="27" r="2" fill="#6d4c41"/>
+    <circle cx="102" cy="27" r="5" fill="#1565c0"/><circle cx="102" cy="27" r="2" fill="#6d4c41"/>
+  </g>
+  <!-- Pucks -->
+  <g><circle cx="84" cy="42" r="4.5" fill="#212121"/><circle cx="84" cy="42" r="3" fill="none" stroke="#424242" stroke-width="0.8"/>
+  <circle cx="95" cy="42" r="4.5" fill="#212121"/><circle cx="95" cy="42" r="3" fill="none" stroke="#424242" stroke-width="0.8"/>
+  <circle cx="106" cy="42" r="4.5" fill="#212121"/><circle cx="106" cy="42" r="3" fill="none" stroke="#424242" stroke-width="0.8"/></g>
+</svg>

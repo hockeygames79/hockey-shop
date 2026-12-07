@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="176" viewBox="0 0 64 176">
+  <!--
+    Kasse, Vorderseite nach links (Richtung 1; Richtung 3 = gespiegelt).
+    Kunden stehen links, das Personal rechts. Grundfläche 1 × 2 Felder = 64 × 96 Pixel
+    (y 80 bis 176). Man sieht die lange Arbeitsplatte von oben und vorn die schmale Stirnseite.
+  -->
+  <defs>
+    <filter id="weich" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" /></filter>
+    <filter id="zart" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.1" /></filter>
+    <linearGradient id="holz" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9c29b" /><stop offset="0.5" stop-color="#ceb38a" /><stop offset="1" stop-color="#bfa276" />
+    </linearGradient>
+    <linearGradient id="holzTiefe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0.14" /><stop offset="1" stop-color="#fff" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b4148" /><stop offset="1" stop-color="#22262b" />
+    </linearGradient>
+    <linearGradient id="frontLicht" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000" stop-opacity="0.15" /><stop offset="0.4" stop-color="#fff" stop-opacity="0.05" />
+      <stop offset="1" stop-color="#000" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="monitor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1c1f23" /><stop offset="1" stop-color="#3a3f45" />
+    </linearGradient>
+    <linearGradient id="karton" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c49565" /><stop offset="1" stop-color="#a77b4c" />
+    </linearGradient>
+  </defs>
+
+  <!-- Schatten auf dem Boden -->
+  <rect x="13" y="167" width="40" height="9" rx="4" fill="#000" opacity="0.42" filter="url(#weich)" />
+  <rect x="11" y="50" width="4" height="120" fill="#000" opacity="0.12" filter="url(#zart)" />
+
+  <!-- Stirnseite der Theke (zeigt zum Betrachter) -->
+  <rect x="15" y="128" width="34" height="44" rx="1.2" fill="url(#front)" />
+  <rect x="15" y="128" width="34" height="44" rx="1.2" fill="url(#frontLicht)" />
+  <rect x="15" y="128" width="34" height="2" fill="#000" opacity="0.35" />
+  <rect x="17" y="138.5" width="30" height="1.4" fill="#e53935" opacity="0.9" />
+  <rect x="17" y="139.9" width="30" height="0.6" fill="#000" opacity="0.3" />
+  <rect x="17" y="167" width="30" height="5" fill="#15181b" />
+
+  <!-- Arbeitsplatte, lang nach hinten -->
+  <rect x="14" y="39" width="36" height="90" rx="2" fill="url(#holz)" />
+  <rect x="14" y="39" width="36" height="90" rx="2" fill="url(#holzTiefe)" />
+  <g stroke="#9c7f55" stroke-width="0.5" opacity="0.32" fill="none">
+    <path d="M20 41 Q21.5 70 19.5 95 T21 127" /><path d="M29 41 Q27.5 66 29.5 92 T28.5 127" />
+    <path d="M40 41 Q41.2 72 39.4 100 T40.5 127" />
+  </g>
+  <rect x="14" y="39" width="36" height="1" fill="#fff" opacity="0.3" />
+  <rect x="14" y="126.4" width="36" height="2.8" fill="#9c7f55" />
+
+  <!-- Pucks (hinten) -->
+  <ellipse cx="25.5" cy="55.5" rx="7" ry="4.6" fill="#000" opacity="0.3" filter="url(#zart)" />
+  <rect x="20" y="45.5" width="11" height="8.5" fill="#0f0f10" />
+  <ellipse cx="25.5" cy="54" rx="5.5" ry="4" fill="#0f0f10" />
+  <line x1="20" y1="48.5" x2="31" y2="48.5" stroke="#3a3a3a" stroke-width="0.5" />
+  <line x1="20" y1="51.5" x2="31" y2="51.5" stroke="#3a3a3a" stroke-width="0.5" />
+  <ellipse cx="25.5" cy="45.5" rx="5.5" ry="4" fill="#3d3d3f" />
+  <ellipse cx="24.4" cy="44.6" rx="2.6" ry="1.4" fill="#fff" opacity="0.13" />
+
+  <!-- Bildschirm auf der Personal-Seite (rechts), leicht zum Betrachter gedreht -->
+  <ellipse cx="38" cy="71" rx="7.5" ry="4.6" fill="#000" opacity="0.32" filter="url(#zart)" />
+  <ellipse cx="38" cy="70" rx="6" ry="3.9" fill="#2a2d31" />
+  <rect x="36.8" y="58" width="2.6" height="12" fill="#2a2d31" />
+  <!-- obere Kante (Gehäusedicke) -->
+  <path d="M47 30 L48.6 28.2 L30.6 48.2 L29 50 Z" fill="#3a3f45" />
+  <!-- Bildfläche: lokales Rechteck 24 × 22, schräg aufs Bild gelegt -->
+  <g transform="matrix(-0.75 0.833 0 1 47 30)">
+    <rect x="0" y="0" width="24" height="22" rx="1" fill="#1b1e22" />
+    <rect x="1.6" y="1.6" width="20.8" height="16.4" rx="0.5" fill="#dce9f5" />
+    <rect x="1.6" y="1.6" width="20.8" height="2.6" fill="#1e88e5" />
+    <rect x="12" y="6" width="9" height="1" fill="#7a8a99" />
+    <rect x="13" y="8.4" width="8" height="1" fill="#7a8a99" />
+    <rect x="12" y="10.8" width="9" height="1" fill="#7a8a99" />
+    <rect x="3" y="13.4" width="7" height="3" rx="0.6" fill="#43a047" />
+    <rect x="1.6" y="1.6" width="8" height="16.4" fill="#fff" opacity="0.12" />
+  </g>
+  <path d="M47 30 L29 50 L29 72 L47 52 Z" fill="#bfe0ff" opacity="0.08" />
+
+  <!-- Kartenterminal auf der Kunden-Seite (links), schräg nach oben -->
+  <ellipse cx="22.5" cy="100.5" rx="6.5" ry="3" fill="#000" opacity="0.32" filter="url(#zart)" />
+  <rect x="18" y="86" width="9.5" height="14" rx="1" fill="#16181b" />
+  <path d="M18 78 L27.5 78 L27.5 87 L18 87 Z" fill="#26292e" />
+  <rect x="19.2" y="79" width="7" height="3.4" rx="0.6" fill="#5fd0c1" />
+  <g fill="#555b63"><circle cx="20.3" cy="84.2" r="0.6" /><circle cx="22.7" cy="84.2" r="0.6" /><circle cx="25.1" cy="84.2" r="0.6" /></g>
+
+  <!-- Tape-Kiste (vorn) mit drei Rollen -->
+  <ellipse cx="32" cy="120.5" rx="13.5" ry="3.4" fill="#000" opacity="0.3" filter="url(#zart)" />
+  <rect x="21" y="91" width="4.5" height="9" rx="1.4" fill="#f2f2f0" />
+  <rect x="29.5" y="90" width="4.5" height="9" rx="1.4" fill="#18181a" />
+  <rect x="38" y="91" width="4.5" height="9" rx="1.4" fill="#f2f2f0" />
+  <rect x="20" y="95" width="24" height="13" fill="#b4875a" />
+  <rect x="20" y="95" width="24" height="1" fill="#e0b582" />
+  <rect x="20" y="108" width="24" height="12" rx="0.8" fill="url(#karton)" />
+  <rect x="20" y="108" width="24" height="1" fill="#e0b582" opacity="0.8" />
+  <rect x="24" y="112" width="15" height="4" rx="0.6" fill="#f4efe6" opacity="0.85" />
+  <rect x="25.5" y="113.4" width="8" height="1" fill="#e53935" />
+</svg>

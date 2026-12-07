@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="80" height="70" viewBox="0 0 80 70">
+  <!--
+    Wandbild über dem Schreibtisch: Objektrahmen mit Eishockey-Trikot in den Farben der
+    Adler Mannheim (dunkelblau, rot, weiß) und einfachem Adler (kein Vereinswappen),
+    darüber ein Fanschal „ADLER MANNHEIM“. 80 × 70 px, Unterkante 70 px über dem Boden.
+    (erzeugt von werkzeuge/buero_grafiken.py – nicht von Hand ändern)
+  -->
+  <defs>
+    <filter id="weich" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" /></filter>
+    <filter id="zart" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="0.9" /></filter>
+    <linearGradient id="rahmen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a3d42" /><stop offset="0.5" stop-color="#1a1c1f" /><stop offset="1" stop-color="#0e0f11" />
+    </linearGradient>
+    <linearGradient id="glas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0" /><stop offset="0.38" stop-color="#fff" stop-opacity="0" />
+      <stop offset="0.4" stop-color="#fff" stop-opacity="0.16" /><stop offset="0.52" stop-color="#fff" stop-opacity="0.05" />
+      <stop offset="0.53" stop-color="#fff" stop-opacity="0" /><stop offset="1" stop-color="#fff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="stoff" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14224a" /><stop offset="0.5" stop-color="#1d2f61" /><stop offset="1" stop-color="#132045" />
+    </linearGradient>
+    <pattern id="strick" width="1.2" height="1.2" patternUnits="userSpaceOnUse">
+      <rect width="1.2" height="1.2" fill="#000" opacity="0" /><rect width="0.5" height="1.2" fill="#fff" opacity="0.07" />
+    </pattern>
+  </defs>
+  <rect x="21.2" y="20" width="40" height="50" fill="#000" opacity="0.32" filter="url(#zart)" />
+  <rect x="20" y="18" width="40" height="50" fill="url(#rahmen)" />
+  <rect x="20" y="18" width="40" height="0.5" fill="#fff" opacity="0.25" />
+  <rect x="22.6" y="20.6" width="34.8" height="44.8" fill="#ece9e2" />
+  <rect x="22.6" y="20.6" width="34.8" height="2" fill="#000" opacity="0.18" />
+  <rect x="22.6" y="20.6" width="1.4" height="44.8" fill="#000" opacity="0.12" />
+  <path d="M35 25.5 L30 27 L23.5 33 L26.5 40.5 L29.5 38.5 L29.7 61.5 L50.3 61.5 L50.5 38.5 L53.5 40.5 L56.5 33 L50 27 L45 25.5 Q40 28.5 35 25.5 Z" fill="#000" opacity="0.25" transform="translate(0.6 0.8)" filter="url(#zart)" />
+  <path d="M35 25.5 L30 27 L23.5 33 L26.5 40.5 L29.5 38.5 L29.7 61.5 L50.3 61.5 L50.5 38.5 L53.5 40.5 L56.5 33 L50 27 L45 25.5 Q40 28.5 35 25.5 Z" fill="url(#stoff)" />
+  <clipPath id="trikotForm"><path d="M35 25.5 L30 27 L23.5 33 L26.5 40.5 L29.5 38.5 L29.7 61.5 L50.3 61.5 L50.5 38.5 L53.5 40.5 L56.5 33 L50 27 L45 25.5 Q40 28.5 35 25.5 Z" /></clipPath>
+  <g clip-path="url(#trikotForm)"><path d="M23 34.2 L27.4 39.2 L28.1 37.6 L24 32.6 Z" fill="#c8102e" /><path d="M57 34.2 L52.6 39.2 L51.9 37.6 L56 32.6 Z" fill="#c8102e" /><path d="M24.4 32 L28.4 36.8 L28.7 36.2 L24.8 31.4 Z" fill="#f4f4f2" /><path d="M55.6 32 L51.6 36.8 L51.3 36.2 L55.2 31.4 Z" fill="#f4f4f2" /><rect x="29" y="54.2" width="22" height="0.8" fill="#f4f4f2" /><rect x="29" y="55.2" width="22" height="2.6" fill="#c8102e" /><rect x="29" y="58" width="22" height="0.8" fill="#f4f4f2" /><path d="M30 27 L35 25.5 Q40 28.5 45 25.5 L50 27 L50.6 29.4 Q40 31.6 29.4 29.4 Z" fill="#c8102e" /></g>
+  <path d="M35 25.5 L30 27 L23.5 33 L26.5 40.5 L29.5 38.5 L29.7 61.5 L50.3 61.5 L50.5 38.5 L53.5 40.5 L56.5 33 L50 27 L45 25.5 Q40 28.5 35 25.5 Z" fill="url(#strick)" />
+  <path d="M35 25.5 Q40 28.5 45 25.5" fill="none" stroke="#f4f4f2" stroke-width="1" />
+  <path d="M38.4 27.6 L40 31.8 L41.6 27.6" fill="none" stroke="#f4f4f2" stroke-width="0.7" />
+  <line x1="38.9" y1="29" x2="41.1" y2="29" stroke="#f4f4f2" stroke-width="0.35" />
+  <line x1="39.3" y1="30.3" x2="40.7" y2="30.3" stroke="#f4f4f2" stroke-width="0.35" />
+  <path d="M40 36.8 C41.2 36.8 41.6 38 41.2 38.8 L42.4 38.4 L47.4 35.6 L46.6 37.4 L48 37.2 L46.6 39.4 L47.6 39.6 L45.2 41.4 L42 41.6 L41.6 43.4 L43.4 46.6 L41 45.6 L40 47.4 L39 45.6 L36.6 46.6 L38.4 43.4 L38 41.6 L34.8 41.4 L32.4 39.6 L33.4 39.4 L32 37.2 L33.4 37.4 L32.6 35.6 L37.6 38.4 L38.8 38.8 C38.4 38 38.8 36.8 40 36.8 Z" fill="#f4f4f2" stroke="#c8102e" stroke-width="0.45" stroke-linejoin="round" />
+  <path d="M40.2 37.6 L41.8 38.1 L40.4 38.6 Z" fill="#f2b632" />
+  <path d="M34 50.5 q1.2 -2.6 2.2 -0.4 q0.8 1.6 1.8 -1.2 q0.6 -1.4 1.2 0.4 q0.8 2.2 2.4 -0.8 q0.9 -1.6 3.6 -0.4" fill="none" stroke="#0b0b0b" stroke-width="0.5" stroke-linecap="round" />
+  <rect x="35" y="63" width="10" height="1.8" fill="#c9a44f" />
+  <rect x="35" y="63" width="10" height="0.4" fill="#fff" opacity="0.4" />
+  <rect x="22.6" y="20.6" width="34.8" height="44.8" fill="url(#glas)" />
+  <path d="M5 3.2 Q40.0 6.0 75 3.2 L75 12.6 Q40.0 15.399999999999999 5 12.6 Z" fill="#000" opacity="0.3" transform="translate(0.8 1.4)" filter="url(#zart)" />
+  <path d="M5 3.2 Q40.0 6.0 75 3.2 L75 12.6 Q40.0 15.399999999999999 5 12.6 Z" fill="#17264d" />
+  <clipPath id="schalForm"><path d="M5 3.2 Q40.0 6.0 75 3.2 L75 12.6 Q40.0 15.399999999999999 5 12.6 Z" /></clipPath>
+  <g clip-path="url(#schalForm)"><path d="M5 3.2 Q40.0 6 75 3.2 L75 4.7 Q40.0 7.5 5 4.7 Z" fill="#c8102e" /><path d="M5 4.7 Q40.0 7.5 75 4.7 L75 5.3 Q40.0 8.1 5 5.3 Z" fill="#f4f4f2" /><path d="M5 10.5 Q40.0 13.3 75 10.5 L75 11.1 Q40.0 13.9 5 11.1 Z" fill="#f4f4f2" /><path d="M5 11.1 Q40.0 13.9 75 11.1 L75 12.7 Q40.0 15.5 5 12.7 Z" fill="#c8102e" /><rect x="5" y="0" width="70" height="20" fill="url(#strick)" /></g>
+  <path id="schalLinie" d="M11 10.1 Q40.0 12.9 69 10.1" fill="none" />
+  <text font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="5.6" font-weight="900" fill="#f4f4f2" letter-spacing="0.25"><textPath href="#schalLinie" xlink:href="#schalLinie" startOffset="50%" text-anchor="middle">ADLER MANNHEIM</textPath></text>
+  <line x1="5" y1="4" x2="2.4" y2="4.9" stroke="#c8102e" stroke-width="0.7" stroke-linecap="round" />
+  <line x1="5" y1="5.6" x2="2.4" y2="6.5" stroke="#f4f4f2" stroke-width="0.7" stroke-linecap="round" />
+  <line x1="5" y1="7.2" x2="2.4" y2="8.1" stroke="#17264d" stroke-width="0.7" stroke-linecap="round" />
+  <line x1="5" y1="8.8" x2="2.4" y2="9.7" stroke="#17264d" stroke-width="0.7" stroke-linecap="round" />
+  <line x1="5" y1="10.4" x2="2.4" y2="11.3" stroke="#f4f4f2" stroke-width="0.7" stroke-linecap="round" />
+  <line x1="5" y1="12" x2="2.4" y2="12.9" stroke="#c8102e" stroke-width="0.7" stroke-linecap="round" />
+  <line x1="75" y1="4" x2="77.6" y2="4.9" stroke="#c8102e" stroke-width="0.7" stroke-linecap="round" />
+  <line x1="75" y1="5.6" x2="77.6" y2="6.5" stroke="#f4f4f2" stroke-width="0.7" stroke-linecap="round" />
+  <line x1="75" y1="7.2" x2="77.6" y2="8.1" stroke="#17264d" stroke-width="0.7" stroke-linecap="round" />
+  <line x1="75" y1="8.8" x2="77.6" y2="9.7" stroke="#17264d" stroke-width="0.7" stroke-linecap="round" />
+  <line x1="75" y1="10.4" x2="77.6" y2="11.3" stroke="#f4f4f2" stroke-width="0.7" stroke-linecap="round" />
+  <line x1="75" y1="12" x2="77.6" y2="12.9" stroke="#c8102e" stroke-width="0.7" stroke-linecap="round" />
+  <circle cx="8" cy="3.5" r="0.7" fill="#9aa0a6" />
+  <circle cx="72" cy="3.5" r="0.7" fill="#9aa0a6" />
+</svg>

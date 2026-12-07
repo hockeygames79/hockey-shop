@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Puck mit gekreuzten Schlägern als Symbol -->
+  <rect width="64" height="64" rx="14" fill="#16202b"/>
+  <path d="M14 10 L34 44 L48 44 L48 50 L30 50 L10 14 Z" fill="#e53935"/>
+  <path d="M50 10 L30 44 L16 44 L16 50 L34 50 L54 14 Z" fill="#f3f6f9"/>
+  <ellipse cx="32" cy="54" rx="10" ry="4" fill="#0b0f14"/>
+</svg>

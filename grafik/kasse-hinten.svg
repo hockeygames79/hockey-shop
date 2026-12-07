@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!--
+    Kasse, Vorderseite nach oben (Richtung 2): Man sieht die Personal-Seite.
+    Kunden stehen hinter der Theke, das Personal davor (zum Betrachter).
+    Offene Rückseite mit Kassenlade und Fächern, Bildschirm zeigt die Kassen-Ansicht.
+  -->
+  <defs>
+    <filter id="weich" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" /></filter>
+    <filter id="zart" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.1" /></filter>
+    <filter id="schein" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" /></filter>
+    <linearGradient id="holz" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dcc6a0" /><stop offset="0.5" stop-color="#ceb38a" /><stop offset="1" stop-color="#bda074" />
+    </linearGradient>
+    <linearGradient id="holzTiefe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0.12" /><stop offset="1" stop-color="#fff" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="korpus" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#363b41" /><stop offset="1" stop-color="#25292e" />
+    </linearGradient>
+    <linearGradient id="fach" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e1013" /><stop offset="1" stop-color="#1d2024" />
+    </linearGradient>
+    <linearGradient id="lade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d4d8dc" /><stop offset="1" stop-color="#8f969d" />
+    </linearGradient>
+    <linearGradient id="bild" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaf3fb" /><stop offset="1" stop-color="#c8dbeb" />
+    </linearGradient>
+    <linearGradient id="karton" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c49565" /><stop offset="1" stop-color="#a77b4c" />
+    </linearGradient>
+  </defs>
+
+  <!-- Schatten auf dem Boden -->
+  <rect x="5" y="114" width="120" height="9" rx="4" fill="#000" opacity="0.4" filter="url(#weich)" />
+
+  <!-- Rückseite der Theke: Korpus mit Fächern -->
+  <rect x="3" y="74" width="122" height="44" rx="1.5" fill="url(#korpus)" />
+  <rect x="3" y="74" width="122" height="2" fill="#000" opacity="0.4" />
+  <!-- Kassenlade -->
+  <rect x="34" y="77" width="46" height="11" rx="1" fill="url(#lade)" />
+  <rect x="34" y="77" width="46" height="0.8" fill="#fff" opacity="0.6" />
+  <rect x="52" y="81.4" width="10" height="2.2" rx="1" fill="#5d646b" />
+  <circle cx="74" cy="82.5" r="1.1" fill="#4a5056" />
+  <!-- Fächer: links Tüten, rechts Kartons -->
+  <rect x="7" y="91" width="54" height="22" rx="1" fill="url(#fach)" />
+  <rect x="67" y="91" width="54" height="22" rx="1" fill="url(#fach)" />
+  <rect x="7" y="91" width="54" height="1.5" fill="#000" opacity="0.5" />
+  <rect x="67" y="91" width="54" height="1.5" fill="#000" opacity="0.5" />
+  <!-- Papiertüten -->
+  <path d="M11 113 L12 99 L29 99 L30 113 Z" fill="#d8c2a0" />
+  <path d="M12 99 L29 99 L28.6 101 L12.3 101 Z" fill="#000" opacity="0.15" />
+  <path d="M15 113 L16 101.5 L33 101.5 L34 113 Z" fill="#e2cda9" />
+  <path d="M19 104 Q24.5 98.5 30 104" stroke="#a8916c" stroke-width="0.9" fill="none" />
+  <rect x="38" y="104" width="19" height="9" rx="0.6" fill="#f2f2ef" />
+  <rect x="38" y="104" width="19" height="1" fill="#fff" />
+  <rect x="38" y="107" width="19" height="0.5" fill="#000" opacity="0.15" />
+  <!-- Kartons mit Pucks und Tape -->
+  <rect x="71" y="100" width="22" height="13" rx="0.8" fill="url(#karton)" />
+  <rect x="71" y="100" width="22" height="1.2" fill="#e0b582" />
+  <rect x="74" y="104" width="12" height="3.5" rx="0.5" fill="#f4efe6" opacity="0.85" />
+  <rect x="96" y="96" width="21" height="17" rx="0.8" fill="url(#karton)" />
+  <rect x="96" y="96" width="21" height="1.2" fill="#e0b582" />
+  <line x1="106.5" y1="96" x2="106.5" y2="113" stroke="#8d653c" stroke-width="0.6" />
+  <rect x="3" y="113" width="122" height="5" fill="#15181b" />
+
+  <!-- Arbeitsplatte -->
+  <rect x="2" y="46" width="124" height="29" rx="2" fill="url(#holz)" />
+  <rect x="2" y="46" width="124" height="29" rx="2" fill="url(#holzTiefe)" />
+  <g stroke="#9c7f55" stroke-width="0.5" opacity="0.35" fill="none">
+    <path d="M6 52 Q40 50.5 70 52.5 T124 51" /><path d="M4 59 Q36 60.5 66 58.5 T124 59.5" />
+    <path d="M6 66 Q30 64.8 62 66.2 T122 65.6" />
+  </g>
+  <rect x="2" y="46" width="124" height="1.2" fill="#fff" opacity="0.35" />
+  <rect x="2" y="72.4" width="124" height="2.8" fill="#9c7f55" />
+
+  <!-- Kartenterminal von hinten (weiter hinten auf der Theke) -->
+  <ellipse cx="36" cy="53" rx="7" ry="1.8" fill="#000" opacity="0.3" filter="url(#zart)" />
+  <path d="M30.5 52.5 L32 39.5 L40 39.5 L41.5 52.5 Z" fill="#1c1e22" />
+  <rect x="32" y="39.5" width="8" height="1.2" fill="#fff" opacity="0.1" />
+
+  <!-- Tape-Kiste von hinten -->
+  <ellipse cx="17" cy="59" rx="12" ry="2.2" fill="#000" opacity="0.3" filter="url(#zart)" />
+  <circle cx="11" cy="46" r="4.6" fill="#f2f2f0" /><circle cx="11" cy="46" r="2" fill="#c9b79a" />
+  <circle cx="17.5" cy="45.5" r="4.6" fill="#18181a" /><circle cx="17.5" cy="45.5" r="2" fill="#c9b79a" />
+  <circle cx="24" cy="46" r="4.6" fill="#f2f2f0" /><circle cx="24" cy="46" r="2" fill="#c9b79a" />
+  <rect x="6" y="48" width="23" height="10.5" rx="1.1" fill="url(#karton)" />
+  <rect x="6" y="48" width="23" height="1.2" fill="#e0b582" />
+
+  <!-- Pucks -->
+  <ellipse cx="115.5" cy="56" rx="7" ry="4.6" fill="#000" opacity="0.3" filter="url(#zart)" />
+  <rect x="110" y="46" width="11" height="8.5" fill="#0f0f10" />
+  <ellipse cx="115.5" cy="54.5" rx="5.5" ry="4" fill="#0f0f10" />
+  <line x1="110" y1="49" x2="121" y2="49" stroke="#3a3a3a" stroke-width="0.5" />
+  <line x1="110" y1="52" x2="121" y2="52" stroke="#3a3a3a" stroke-width="0.5" />
+  <ellipse cx="115.5" cy="46" rx="5.5" ry="4" fill="#3d3d3f" />
+
+  <!-- Bildschirm zum Personal: zeigt die Kassen-Ansicht und leuchtet leicht -->
+  <ellipse cx="88" cy="67" rx="10" ry="5" fill="#000" opacity="0.32" filter="url(#zart)" />
+  <ellipse cx="88" cy="65.5" rx="8" ry="4" fill="#2a2d31" />
+  <rect x="85.5" y="54" width="5" height="12" fill="#2a2d31" />
+  <rect x="68" y="30" width="40" height="27" rx="2.5" fill="#bfe0ff" opacity="0.35" filter="url(#schein)" />
+  <rect x="69" y="31" width="38" height="25" rx="2.2" fill="#1b1e22" />
+  <rect x="71" y="33" width="34" height="19.5" rx="0.8" fill="url(#bild)" />
+  <rect x="71" y="33" width="34" height="3.2" fill="#1e88e5" />
+  <g fill="#7a8a99">
+    <rect x="73" y="38.4" width="16" height="1.1" /><rect x="73" y="41" width="13" height="1.1" /><rect x="73" y="43.6" width="15" height="1.1" />
+  </g>
+  <g fill="#41505e"><rect x="96" y="38.4" width="7" height="1.1" /><rect x="97" y="41" width="6" height="1.1" /><rect x="96" y="43.6" width="7" height="1.1" /></g>
+  <rect x="90" y="47" width="13" height="4" rx="0.8" fill="#43a047" />
+  <rect x="73" y="47.4" width="12" height="1.4" fill="#41505e" />
+  <path d="M71 33 L84 33 L76 52.5 L71 52.5 Z" fill="#fff" opacity="0.12" />
+</svg>

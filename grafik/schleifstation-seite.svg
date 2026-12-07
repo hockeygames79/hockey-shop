@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="176" viewBox="0 0 64 176">
+  <!--
+    Schleifstation, Vorderseite nach links (Richtung 1; Richtung 3 = gespiegelt).
+    Bild 64 × 176, Grundfläche 1 × 2 Felder unten (y 80 bis 176): Schrank längs, oben die Maschine,
+    links Schlitten und Haube der Schleifscheibe.
+    (erzeugt von werkzeuge/stationen_grafiken.py – nicht von Hand ändern)
+  -->
+  <defs>
+    <filter id="weich" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" /></filter>
+    <filter id="zart" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.1" /></filter>
+    <filter id="hauch" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="0.6" /></filter>
+    <linearGradient id="holz" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9c29b" /><stop offset="0.5" stop-color="#ccb187" /><stop offset="1" stop-color="#bc9f73" />
+    </linearGradient>
+    <linearGradient id="paneel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#454c54" /><stop offset="1" stop-color="#30353b" />
+    </linearGradient>
+    <linearGradient id="kufe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfcfd" /><stop offset="0.5" stop-color="#aab1b8" /><stop offset="1" stop-color="#666d74" />
+    </linearGradient>
+    <linearGradient id="chrom" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f767d" /><stop offset="0.35" stop-color="#eef1f3" /><stop offset="0.65" stop-color="#a3aab2" />
+      <stop offset="1" stop-color="#5a6168" />
+    </linearGradient>
+    <linearGradient id="chromQuer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef1f3" /><stop offset="0.5" stop-color="#a3aab2" /><stop offset="1" stop-color="#666d75" />
+    </linearGradient>
+    <linearGradient id="weiss" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#faf9f6" /><stop offset="1" stop-color="#dcd9d2" />
+    </linearGradient>
+    <linearGradient id="stahl" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0" stop-color="#c9cdd1" /><stop offset="0.3" stop-color="#eef0f2" /><stop offset="0.55" stop-color="#b8bdc2" />
+      <stop offset="0.8" stop-color="#e1e4e7" /><stop offset="1" stop-color="#a9aeb3" />
+    </linearGradient>
+    <linearGradient id="graphit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#40464d" /><stop offset="1" stop-color="#262a2e" />
+    </linearGradient>
+    <linearGradient id="glanz" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000" stop-opacity="0.16" /><stop offset="0.35" stop-color="#fff" stop-opacity="0.06" />
+      <stop offset="0.7" stop-color="#fff" stop-opacity="0" /><stop offset="1" stop-color="#000" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="gummi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26292c" /><stop offset="1" stop-color="#303438" />
+    </linearGradient>
+    <linearGradient id="polster" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.22" /><stop offset="0.45" stop-color="#fff" stop-opacity="0" />
+      <stop offset="1" stop-color="#000" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="polsterR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.22" /><stop offset="0.45" stop-color="#fff" stop-opacity="0" />
+      <stop offset="1" stop-color="#000" stop-opacity="0.22" />
+    </linearGradient>
+    <radialGradient id="kugel" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.3" /><stop offset="0.5" stop-color="#fff" stop-opacity="0" />
+      <stop offset="1" stop-color="#000" stop-opacity="0.35" />
+    </radialGradient>
+    <radialGradient id="scheibe" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#f4f6f8" /><stop offset="0.6" stop-color="#b9bfc5" /><stop offset="1" stop-color="#7a8188" />
+    </radialGradient>
+    <radialGradient id="lampe" cx="0.5" cy="0" r="1">
+      <stop offset="0" stop-color="#fff6d8" stop-opacity="0.45" /><stop offset="1" stop-color="#fff6d8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="eis" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d2440" /><stop offset="0.55" stop-color="#1f4f7a" /><stop offset="1" stop-color="#b9d9ee" />
+    </linearGradient>
+    <linearGradient id="licht" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3d6" stop-opacity="0.3" /><stop offset="1" stop-color="#fff3d6" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="folie" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.2" /><stop offset="0.4" stop-color="#fff" stop-opacity="0.04" />
+      <stop offset="0.55" stop-color="#fff" stop-opacity="0.18" /><stop offset="1" stop-color="#fff" stop-opacity="0.05" />
+    </linearGradient>
+  </defs>
+  <rect x="9" y="84" width="46" height="90" fill="#000" rx="4" opacity="0.4" filter="url(#weich)" />
+  <rect x="10.7" y="39" width="42.6" height="90" fill="url(#stahl)" />
+  <rect x="12" y="39" width="0.4" height="90" fill="#fff" opacity="0.35" />
+  <rect x="22" y="39" width="0.4" height="90" fill="#fff" opacity="0.35" />
+  <rect x="32" y="39" width="0.4" height="90" fill="#fff" opacity="0.35" />
+  <rect x="42" y="39" width="0.4" height="90" fill="#fff" opacity="0.35" />
+  <rect x="10.7" y="129" width="42.6" height="40" fill="url(#graphit)" />
+  <rect x="10.7" y="129" width="42.6" height="40" fill="url(#glanz)" />
+  <rect x="10.7" y="129" width="42.6" height="1.4" fill="#e1e4e7" />
+  <rect x="20" y="143" width="24" height="0.9" fill="#0f1113" />
+  <rect x="20" y="144.8" width="24" height="0.9" fill="#0f1113" />
+  <rect x="20" y="146.6" width="24" height="0.9" fill="#0f1113" />
+  <rect x="20" y="148.4" width="24" height="0.9" fill="#0f1113" />
+  <rect x="12" y="167" width="40" height="4" fill="#15181b" />
+  <path d="M45 60 C45 38 49 26 50 57 L50 73" stroke="#3a3f45" stroke-width="4.2" fill="none" />
+  <path d="M45 60 C45 38 49 26 50 57 L50 73" stroke="#5b6168" stroke-width="4.2" fill="none" stroke-dasharray="0.7 1.1" />
+  <rect x="13.3" y="39" width="2.7" height="37.5" fill="url(#chrom)" />
+  <rect x="13.3" y="76.5" width="2.7" height="3" fill="#8d949b" />
+  <rect x="16" y="43" width="13.3" height="16.5" fill="#d7dbdf" />
+  <rect x="16" y="59.5" width="13.3" height="5" fill="#aab1b8" />
+  <g transform="translate(22.7 57.5) scale(1)"><rect x="-0.45" y="-2.2" width="0.9" height="2.2" fill="url(#chrom)" /><path d="M-1.6 -5.2 L1.6 -5.2 L0.8 -2 L-0.8 -2 Z" fill="#18191b" /><rect x="-2.7" y="-5.8" width="5.4" height="0.8" rx="0.3" fill="#0d0e10" /><path d="M-2.8 -5.6 C-3.4 -8.5 -3.4 -12 -2.6 -14.2 L2.6 -14.2 C3.4 -12 3.4 -8.5 2.8 -5.6 Z" fill="#141517" /><path d="M-2.8 -5.6 C-3.4 -8.5 -3.4 -12 -2.6 -14.2 L-1.4 -14.2 C-2 -12 -2 -8.5 -1.6 -5.6 Z" fill="#fff" opacity="0.14" /><ellipse cx="0" cy="-6.6" rx="2.4" ry="1.4" fill="#000" opacity="0.25" /><path d="M-1.7 -14 L-1.4 -17 Q0 -17.7 1.4 -17 L1.7 -14 Z" fill="#2a2c30" /><rect x="-0.8" y="-16.4" width="1.6" height="1" rx="0.2" fill="#d32f2f" /><path d="M-1 -13.4 L1 -12.2 L-1 -11 L1 -9.8 L-1 -8.6" stroke="#f1f1ee" stroke-width="0.4" fill="none" opacity="0.8" /><path d="M-3.1 -9.6 Q0 -10.6 3.1 -9.6" stroke="#d32f2f" stroke-width="0.6" fill="none" /></g>
+  <rect x="17" y="48" width="11.3" height="3" fill="#c3c9cf" />
+  <rect x="18.7" y="50" width="29.3" height="42" fill="#4a5058" />
+  <rect x="18.7" y="50" width="1" height="42" fill="#fff" opacity="0.18" />
+  <rect x="26.7" y="49" width="18.6" height="18" fill="#565d65" />
+  <rect x="26.7" y="67" width="18.6" height="4" fill="#3a4047" />
+  <rect x="29" y="50" width="0.6" height="15" fill="#1b1d20" />
+  <rect x="32.2" y="50" width="0.6" height="15" fill="#1b1d20" />
+  <rect x="35.4" y="50" width="0.6" height="15" fill="#1b1d20" />
+  <rect x="38.6" y="50" width="0.6" height="15" fill="#1b1d20" />
+  <rect x="41.8" y="50" width="0.6" height="15" fill="#1b1d20" />
+  <rect x="18.7" y="92" width="29.3" height="28" fill="url(#graphit)" />
+  <rect x="18.7" y="92" width="29.3" height="28" fill="url(#glanz)" />
+  <rect x="18.7" y="92" width="29.3" height="1.2" fill="#c62828" />
+  <ellipse cx="18" cy="84" rx="5" ry="11" fill="url(#scheibe)" />
+  <ellipse cx="18" cy="84" rx="5" ry="11" fill="none" stroke="#3a3f45" stroke-width="0.5" />
+  <ellipse cx="17" cy="73" rx="3" ry="2.4" fill="#f2c200" />
+  <ellipse cx="17" cy="73" rx="2.2" ry="1.7" fill="#d32f2f" />
+  <ellipse cx="46" cy="122" rx="3.4" ry="1.4" fill="#1b1d20" />
+  <path d="M46 122 C46 100 44 58 21 66" stroke="#2a2d31" stroke-width="1.4" fill="none" />
+  <path d="M46 122 C46 100 44 58 21 66" stroke="#6f767d" stroke-width="0.5" fill="none" stroke-dasharray="0.6 0.6" />
+  <path d="M20 66 L28 66 L26.6 63 L21.4 63 Z" fill="#2a2d31" />
+  <ellipse cx="24" cy="66" rx="4" ry="0.9" fill="#fff6d8" />
+</svg>

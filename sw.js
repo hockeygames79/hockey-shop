@@ -1,0 +1,135 @@
+// ------------------------------------------------------------
+// Offline-Speicher (Service Worker) der Website.
+//
+// Das ist eine VORLAGE: npm run build setzt Version und Dateiliste ein
+// (werkzeuge/offline-app.js) und legt das Ergebnis als dist/sw.js ab.
+// Im Entwicklungsserver läuft er nicht.
+//
+// So arbeitet er:
+// - Beim ersten Besuch lädt er alle Dateien des Spiels und legt sie auf dem
+//   Gerät ab. Danach startet das Spiel auch ohne Internet.
+// - Das Spiel kommt immer aus diesem Speicher – alle Dateien passen also
+//   sicher zusammen, auch bei schlechtem WLAN.
+// - Gibt es online eine neue Version, lädt er sie im Hintergrund komplett
+//   herunter. Sie startet dann beim nächsten Öffnen des Spiels.
+// ------------------------------------------------------------
+
+const VERSION = "1f14831d3428";
+const DATEIEN = [
+  "assets/index-DDPLgg0d.js",
+  "assets/index-VGu8fe79.css",
+  "favicon.svg",
+  "grafik/ausruestungswand-seite.svg",
+  "grafik/ausruestungswand-vorn.svg",
+  "grafik/buero/aktenregal.svg",
+  "grafik/buero/buerostuhl.svg",
+  "grafik/buero/holz.svg",
+  "grafik/buero/licht.svg",
+  "grafik/buero/pflanze.svg",
+  "grafik/buero/schreibtisch.svg",
+  "grafik/buero/teppich.svg",
+  "grafik/buero/trikot.svg",
+  "grafik/figur/hinten-0.svg",
+  "grafik/figur/hinten-1.svg",
+  "grafik/figur/hinten-2.svg",
+  "grafik/figur/hinten-3.svg",
+  "grafik/figur/hinten-4.svg",
+  "grafik/figur/hinten-5.svg",
+  "grafik/figur/hinten-6.svg",
+  "grafik/figur/hinten-7.svg",
+  "grafik/figur/hinten-steht.svg",
+  "grafik/figur/seite-0.svg",
+  "grafik/figur/seite-1.svg",
+  "grafik/figur/seite-2.svg",
+  "grafik/figur/seite-3.svg",
+  "grafik/figur/seite-4.svg",
+  "grafik/figur/seite-5.svg",
+  "grafik/figur/seite-6.svg",
+  "grafik/figur/seite-7.svg",
+  "grafik/figur/seite-steht.svg",
+  "grafik/figur/vorn-0.svg",
+  "grafik/figur/vorn-1.svg",
+  "grafik/figur/vorn-2.svg",
+  "grafik/figur/vorn-3.svg",
+  "grafik/figur/vorn-4.svg",
+  "grafik/figur/vorn-5.svg",
+  "grafik/figur/vorn-6.svg",
+  "grafik/figur/vorn-7.svg",
+  "grafik/figur/vorn-steht.svg",
+  "grafik/grundriss/ausruestungswand.svg",
+  "grafik/grundriss/kasse.svg",
+  "grafik/grundriss/lager.svg",
+  "grafik/grundriss/schlaegerstaender.svg",
+  "grafik/grundriss/schlaegerwand.svg",
+  "grafik/grundriss/schleifstation.svg",
+  "grafik/grundriss/schlittschuhanprobe.svg",
+  "grafik/grundriss/torwartecke.svg",
+  "grafik/kasse-hinten.svg",
+  "grafik/kasse-seite.svg",
+  "grafik/kasse-vorn.svg",
+  "grafik/lager-seite.svg",
+  "grafik/lager-vorn.svg",
+  "grafik/raum/beton.svg",
+  "grafik/schlaegerstaender-seite.svg",
+  "grafik/schlaegerstaender-vorn.svg",
+  "grafik/schlaegerwand-seite.svg",
+  "grafik/schlaegerwand-vorn.svg",
+  "grafik/schleifstation-hinten.svg",
+  "grafik/schleifstation-seite.svg",
+  "grafik/schleifstation-vorn.svg",
+  "grafik/schlittschuhanprobe-hinten.svg",
+  "grafik/schlittschuhanprobe-seite.svg",
+  "grafik/schlittschuhanprobe-vorn.svg",
+  "grafik/torwartecke-seite.svg",
+  "grafik/torwartecke-vorn.svg",
+  "index.html",
+  "lizenzen.txt",
+  "manifest.webmanifest",
+  "symbol/app-180.png",
+  "symbol/app-192.png",
+  "symbol/app-512.png"
+];
+
+const PRAEFIX = 'hockey-shop-';
+const SPEICHER = PRAEFIX + VERSION;
+
+// Neue Version: alle Dateien frisch vom Server holen und ablegen
+self.addEventListener('install', (ereignis) => {
+  ereignis.waitUntil(
+    (async () => {
+      const speicher = await caches.open(SPEICHER);
+      // cache: 'reload' = am Zwischenspeicher des Browsers vorbei, damit keine alte Datei hineinrutscht
+      await speicher.addAll(DATEIEN.map((datei) => new Request(datei, { cache: 'reload' })));
+      await self.skipWaiting(); // nicht warten, bis alle Fenster mit der alten Version zu sind
+    })(),
+  );
+});
+
+// Neue Version übernimmt: Speicher älterer Versionen löschen
+self.addEventListener('activate', (ereignis) => {
+  ereignis.waitUntil(
+    (async () => {
+      const namen = await caches.keys();
+      const alt = namen.filter((name) => name.startsWith(PRAEFIX) && name !== SPEICHER);
+      await Promise.all(alt.map((name) => caches.delete(name)));
+      await self.clients.claim();
+    })(),
+  );
+});
+
+// Jede Anfrage der Seite: zuerst im Speicher nachsehen, nur sonst ins Internet
+self.addEventListener('fetch', (ereignis) => {
+  const anfrage = ereignis.request;
+  if (anfrage.method !== 'GET') return;
+  if (new URL(anfrage.url).origin !== self.location.origin) return; // fremde Seiten nicht anfassen
+
+  ereignis.respondWith(
+    (async () => {
+      const speicher = await caches.open(SPEICHER);
+      // Aufruf der Seite selbst (Adresse mit oder ohne index.html) → gespeicherte index.html
+      const gesucht = anfrage.mode === 'navigate' ? new URL('index.html', self.location.href).href : anfrage;
+      const gespeichert = await speicher.match(gesucht, { ignoreSearch: true });
+      return gespeichert ?? fetch(anfrage);
+    })(),
+  );
+});

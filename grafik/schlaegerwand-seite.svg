@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="252" viewBox="0 0 100 252">
+  <!--
+    Schläger-Wand an der rechten Seitenwand (Richtung 1); an der linken Wand gespiegelt.
+    Bild 100 × 252: Boden-Streifen davor x 0 bis 64, drei Felder tief (y 108 bis 252).
+    Die Seitenwand ist schräg gezeichnet: je Pixel Höhe ein Drittel Pixel nach außen.
+    (Erzeugt per Skript; die Schläger-Farben stammen aus der Stilprobe.)
+  -->
+  <defs>
+    <filter id="weich" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" /></filter>
+    <filter id="zart" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.1" /></filter>
+    <linearGradient id="metall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef0f2" /><stop offset="0.5" stop-color="#a3aab2" /><stop offset="1" stop-color="#666d75" />
+    </linearGradient>
+    <linearGradient id="metallQuer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#666d75" /><stop offset="0.5" stop-color="#c3c9cf" /><stop offset="1" stop-color="#7d848b" />
+    </linearGradient>
+    <linearGradient id="holz" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9c29b" /><stop offset="0.5" stop-color="#ccb187" /><stop offset="1" stop-color="#bc9f73" />
+    </linearGradient>
+    <linearGradient id="paneel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#454c54" /><stop offset="1" stop-color="#30353b" />
+    </linearGradient>
+    <linearGradient id="paneelSeite" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2c3136" /><stop offset="1" stop-color="#3d434a" />
+    </linearGradient>
+    <linearGradient id="sockel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a4046" /><stop offset="1" stop-color="#262a2f" />
+    </linearGradient>
+  </defs>
+
+  <!-- Schatten des Paneels auf der Wand -->
+  <polygon points="64.67,106 97.33,8 97.33,152 64.67,250" fill="#000" opacity="0.2" filter="url(#weich)" />
+  <!-- Dunkles Lamellen-Paneel an der Wand -->
+  <polygon points="65.33,108 94.67,20 94.67,156 65.33,244" fill="url(#paneelSeite)" />
+  <line x1="67.33" y1="102" x2="67.33" y2="238" stroke="#1d2125" stroke-width="0.7" />
+  <line x1="70" y1="94" x2="70" y2="230" stroke="#1d2125" stroke-width="0.7" />
+  <line x1="72.67" y1="86" x2="72.67" y2="222" stroke="#1d2125" stroke-width="0.7" />
+  <line x1="75.33" y1="78" x2="75.33" y2="214" stroke="#1d2125" stroke-width="0.7" />
+  <line x1="78" y1="70" x2="78" y2="206" stroke="#1d2125" stroke-width="0.7" />
+  <line x1="80.67" y1="62" x2="80.67" y2="198" stroke="#1d2125" stroke-width="0.7" />
+  <line x1="83.33" y1="54" x2="83.33" y2="190" stroke="#1d2125" stroke-width="0.7" />
+  <line x1="86" y1="46" x2="86" y2="182" stroke="#1d2125" stroke-width="0.7" />
+  <line x1="88.67" y1="38" x2="88.67" y2="174" stroke="#1d2125" stroke-width="0.7" />
+  <line x1="91.33" y1="30" x2="91.33" y2="166" stroke="#1d2125" stroke-width="0.7" />
+  <line x1="94" y1="22" x2="94" y2="158" stroke="#1d2125" stroke-width="0.7" />
+  <!-- Kopfleiste -->
+  <polygon points="94.67,20 99.33,6 99.33,142 94.67,156" fill="#1f2328" />
+  <line x1="95" y1="19" x2="95" y2="155" stroke="#e53935" stroke-width="0.9" />
+  <!-- Ablage am Boden: Oberseite und vordere Stirnseite -->
+  <polygon points="52,108 64,108 64,256 52,256" fill="#000" opacity="0.3" filter="url(#weich)" />
+  <polygon points="56.33,103 66.33,103 66.33,243 56.33,243" fill="url(#holz)" />
+  <polygon points="56.33,243 66.33,243 64,250 54,250" fill="#a8885d" />
+  <!-- Halteleiste hinten (wird von den Schlägern teils verdeckt) -->
+  <line x1="86.33" y1="38" x2="86.33" y2="170" stroke="#8f969d" stroke-width="3" stroke-linecap="round" />
+  <line x1="85.63" y1="38" x2="85.63" y2="170" stroke="#e6e9ec" stroke-width="0.9" />
+  <!-- Schläger von hinten nach vorn: Blätter zeigen abwechselnd nach vorn und hinten -->
+  <g transform="translate(2.5 -1)" opacity="0.25" filter="url(#zart)"><line x1="60.67" y1="110" x2="87.67" y2="32" stroke="#000" stroke-width="3.8" /><path d="M60.67 110 q-0.5 3.25 -2.5 13" stroke="#000" stroke-width="4" stroke-linecap="round" fill="none" /></g>
+    <path d="M60.67 110 q-0.5 3.25 -2.5 13" stroke="#141414" stroke-width="3.8" stroke-linecap="round" fill="none" />
+    <line x1="60.67" y1="110" x2="87.67" y2="32" stroke="#16181b" stroke-width="3.6" />
+    <line x1="76.33" y1="64.76" x2="79.57" y2="55.4" stroke="#c9cdd2" stroke-width="3.6" />
+    <line x1="72.01" y1="77.24" x2="72.55" y2="75.68" stroke="#c9cdd2" stroke-width="3.6" />
+    <line x1="59.67" y1="110" x2="86.67" y2="32" stroke="#fff" stroke-width="0.8" opacity="0.28" />
+    <line x1="86.59" y1="35.12" x2="88.48" y2="29.66" stroke="#0d0d0d" stroke-width="4.6" stroke-linecap="round" />
+  <g transform="translate(2.5 -1)" opacity="0.25" filter="url(#zart)"><line x1="60.67" y1="121.3" x2="87.67" y2="43.3" stroke="#000" stroke-width="3.8" /><path d="M60.67 121.3 q-0.5 -3.25 -2.5 -13" stroke="#000" stroke-width="4" stroke-linecap="round" fill="none" /></g>
+    <path d="M60.67 121.3 q-0.5 -3.25 -2.5 -13" stroke="#141414" stroke-width="3.8" stroke-linecap="round" fill="none" />
+    <line x1="60.67" y1="121.3" x2="87.67" y2="43.3" stroke="#a51c1c" stroke-width="3.6" />
+    <line x1="76.33" y1="76.06" x2="79.57" y2="66.7" stroke="#16181b" stroke-width="3.6" />
+    <line x1="72.01" y1="88.54" x2="72.55" y2="86.98" stroke="#16181b" stroke-width="3.6" />
+    <line x1="59.67" y1="121.3" x2="86.67" y2="43.3" stroke="#fff" stroke-width="0.8" opacity="0.28" />
+    <line x1="86.59" y1="46.42" x2="88.48" y2="40.96" stroke="#0d0d0d" stroke-width="4.6" stroke-linecap="round" />
+  <g transform="translate(2.5 -1)" opacity="0.25" filter="url(#zart)"><line x1="60.67" y1="132.6" x2="87.67" y2="54.6" stroke="#000" stroke-width="3.8" /><path d="M60.67 132.6 q-0.5 3.25 -2.5 13" stroke="#000" stroke-width="4" stroke-linecap="round" fill="none" /></g>
+    <path d="M60.67 132.6 q-0.5 3.25 -2.5 13" stroke="#141414" stroke-width="3.8" stroke-linecap="round" fill="none" />
+    <line x1="60.67" y1="132.6" x2="87.67" y2="54.6" stroke="#16181b" stroke-width="3.6" />
+    <line x1="76.33" y1="87.36" x2="79.57" y2="78" stroke="#e53935" stroke-width="3.6" />
+    <line x1="72.01" y1="99.84" x2="72.55" y2="98.28" stroke="#e53935" stroke-width="3.6" />
+    <line x1="59.67" y1="132.6" x2="86.67" y2="54.6" stroke="#fff" stroke-width="0.8" opacity="0.28" />
+    <line x1="86.59" y1="57.72" x2="88.48" y2="52.26" stroke="#0d0d0d" stroke-width="4.6" stroke-linecap="round" />
+  <g transform="translate(2.5 -1)" opacity="0.25" filter="url(#zart)"><line x1="60.67" y1="143.9" x2="87.67" y2="65.9" stroke="#000" stroke-width="3.8" /><path d="M60.67 143.9 q-0.5 -3.25 -2.5 -13" stroke="#000" stroke-width="4" stroke-linecap="round" fill="none" /></g>
+    <path d="M60.67 143.9 q-0.5 -3.25 -2.5 -13" stroke="#bdbdbd" stroke-width="4.8" stroke-linecap="round" fill="none" />
+    <path d="M60.67 143.9 q-0.5 -3.25 -2.5 -13" stroke="#f4f4f4" stroke-width="3.8" stroke-linecap="round" fill="none" />
+    <line x1="60.67" y1="143.9" x2="87.67" y2="65.9" stroke="#eef1f3" stroke-width="3.6" />
+    <line x1="76.33" y1="98.66" x2="79.57" y2="89.3" stroke="#1d3a6b" stroke-width="3.6" />
+    <line x1="72.01" y1="111.14" x2="72.55" y2="109.58" stroke="#1d3a6b" stroke-width="3.6" />
+    <line x1="59.67" y1="143.9" x2="86.67" y2="65.9" stroke="#fff" stroke-width="0.8" opacity="0.28" />
+    <line x1="86.59" y1="69.02" x2="88.48" y2="63.56" stroke="#0d0d0d" stroke-width="4.6" stroke-linecap="round" />
+  <g transform="translate(2.5 -1)" opacity="0.25" filter="url(#zart)"><line x1="60.67" y1="155.2" x2="87.67" y2="77.2" stroke="#000" stroke-width="3.8" /><path d="M60.67 155.2 q-0.5 3.25 -2.5 13" stroke="#000" stroke-width="4" stroke-linecap="round" fill="none" /></g>
+    <path d="M60.67 155.2 q-0.5 3.25 -2.5 13" stroke="#bdbdbd" stroke-width="4.8" stroke-linecap="round" fill="none" />
+    <path d="M60.67 155.2 q-0.5 3.25 -2.5 13" stroke="#f4f4f4" stroke-width="3.8" stroke-linecap="round" fill="none" />
+    <line x1="60.67" y1="155.2" x2="87.67" y2="77.2" stroke="#e9ecef" stroke-width="3.6" />
+    <line x1="76.33" y1="109.96" x2="79.57" y2="100.6" stroke="#16181b" stroke-width="3.6" />
+    <line x1="72.01" y1="122.44" x2="72.55" y2="120.88" stroke="#16181b" stroke-width="3.6" />
+    <line x1="59.67" y1="155.2" x2="86.67" y2="77.2" stroke="#fff" stroke-width="0.8" opacity="0.28" />
+    <line x1="86.59" y1="80.32" x2="88.48" y2="74.86" stroke="#0d0d0d" stroke-width="4.6" stroke-linecap="round" />
+  <g transform="translate(2.5 -1)" opacity="0.25" filter="url(#zart)"><line x1="60.67" y1="166.5" x2="87.67" y2="88.5" stroke="#000" stroke-width="3.8" /><path d="M60.67 166.5 q-0.5 -3.25 -2.5 -13" stroke="#000" stroke-width="4" stroke-linecap="round" fill="none" /></g>
+    <path d="M60.67 166.5 q-0.5 -3.25 -2.5 -13" stroke="#141414" stroke-width="3.8" stroke-linecap="round" fill="none" />
+    <line x1="60.67" y1="166.5" x2="87.67" y2="88.5" stroke="#d9dde1" stroke-width="3.6" />
+    <line x1="76.33" y1="121.26" x2="79.57" y2="111.9" stroke="#b71c1c" stroke-width="3.6" />
+    <line x1="72.01" y1="133.74" x2="72.55" y2="132.18" stroke="#b71c1c" stroke-width="3.6" />
+    <line x1="59.67" y1="166.5" x2="86.67" y2="88.5" stroke="#fff" stroke-width="0.8" opacity="0.28" />
+    <line x1="86.59" y1="91.62" x2="88.48" y2="86.16" stroke="#0d0d0d" stroke-width="4.6" stroke-linecap="round" />
+  <g transform="translate(2.5 -1)" opacity="0.25" filter="url(#zart)"><line x1="60.67" y1="177.8" x2="87.67" y2="99.8" stroke="#000" stroke-width="3.8" /><path d="M60.67 177.8 q-0.5 3.25 -2.5 13" stroke="#000" stroke-width="4" stroke-linecap="round" fill="none" /></g>
+    <path d="M60.67 177.8 q-0.5 3.25 -2.5 13" stroke="#141414" stroke-width="3.8" stroke-linecap="round" fill="none" />
+    <line x1="60.67" y1="177.8" x2="87.67" y2="99.8" stroke="#1d3a6b" stroke-width="3.6" />
+    <line x1="76.33" y1="132.56" x2="79.57" y2="123.2" stroke="#e8eaed" stroke-width="3.6" />
+    <line x1="72.01" y1="145.04" x2="72.55" y2="143.48" stroke="#e8eaed" stroke-width="3.6" />
+    <line x1="59.67" y1="177.8" x2="86.67" y2="99.8" stroke="#fff" stroke-width="0.8" opacity="0.28" />
+    <line x1="86.59" y1="102.92" x2="88.48" y2="97.46" stroke="#0d0d0d" stroke-width="4.6" stroke-linecap="round" />
+  <g transform="translate(2.5 -1)" opacity="0.25" filter="url(#zart)"><line x1="60.67" y1="189.1" x2="87.67" y2="111.1" stroke="#000" stroke-width="3.8" /><path d="M60.67 189.1 q-0.5 -3.25 -2.5 -13" stroke="#000" stroke-width="4" stroke-linecap="round" fill="none" /></g>
+    <path d="M60.67 189.1 q-0.5 -3.25 -2.5 -13" stroke="#141414" stroke-width="3.8" stroke-linecap="round" fill="none" />
+    <line x1="60.67" y1="189.1" x2="87.67" y2="111.1" stroke="#16181b" stroke-width="3.6" />
+    <line x1="76.33" y1="143.86" x2="79.57" y2="134.5" stroke="#4fc3f7" stroke-width="3.6" />
+    <line x1="72.01" y1="156.34" x2="72.55" y2="154.78" stroke="#4fc3f7" stroke-width="3.6" />
+    <line x1="59.67" y1="189.1" x2="86.67" y2="111.1" stroke="#fff" stroke-width="0.8" opacity="0.28" />
+    <line x1="86.59" y1="114.22" x2="88.48" y2="108.76" stroke="#0d0d0d" stroke-width="4.6" stroke-linecap="round" />
+  <g transform="translate(2.5 -1)" opacity="0.25" filter="url(#zart)"><line x1="60.67" y1="200.4" x2="87.67" y2="122.4" stroke="#000" stroke-width="3.8" /><path d="M60.67 200.4 q-0.5 3.25 -2.5 13" stroke="#000" stroke-width="4" stroke-linecap="round" fill="none" /></g>
+    <path d="M60.67 200.4 q-0.5 3.25 -2.5 13" stroke="#bdbdbd" stroke-width="4.8" stroke-linecap="round" fill="none" />
+    <path d="M60.67 200.4 q-0.5 3.25 -2.5 13" stroke="#f4f4f4" stroke-width="3.8" stroke-linecap="round" fill="none" />
+    <line x1="60.67" y1="200.4" x2="87.67" y2="122.4" stroke="#16181b" stroke-width="3.6" />
+    <line x1="76.33" y1="155.16" x2="79.57" y2="145.8" stroke="#9e9e9e" stroke-width="3.6" />
+    <line x1="72.01" y1="167.64" x2="72.55" y2="166.08" stroke="#9e9e9e" stroke-width="3.6" />
+    <line x1="59.67" y1="200.4" x2="86.67" y2="122.4" stroke="#fff" stroke-width="0.8" opacity="0.28" />
+    <line x1="86.59" y1="125.52" x2="88.48" y2="120.06" stroke="#0d0d0d" stroke-width="4.6" stroke-linecap="round" />
+  <g transform="translate(2.5 -1)" opacity="0.25" filter="url(#zart)"><line x1="60.67" y1="211.7" x2="87.67" y2="133.7" stroke="#000" stroke-width="3.8" /><path d="M60.67 211.7 q-0.5 -3.25 -2.5 -13" stroke="#000" stroke-width="4" stroke-linecap="round" fill="none" /></g>
+    <path d="M60.67 211.7 q-0.5 -3.25 -2.5 -13" stroke="#141414" stroke-width="3.8" stroke-linecap="round" fill="none" />
+    <line x1="60.67" y1="211.7" x2="87.67" y2="133.7" stroke="#2f3338" stroke-width="3.6" />
+    <line x1="76.33" y1="166.46" x2="79.57" y2="157.1" stroke="#d32f2f" stroke-width="3.6" />
+    <line x1="72.01" y1="178.94" x2="72.55" y2="177.38" stroke="#d32f2f" stroke-width="3.6" />
+    <line x1="59.67" y1="211.7" x2="86.67" y2="133.7" stroke="#fff" stroke-width="0.8" opacity="0.28" />
+    <line x1="86.59" y1="136.82" x2="88.48" y2="131.36" stroke="#0d0d0d" stroke-width="4.6" stroke-linecap="round" />
+  <g transform="translate(2.5 -1)" opacity="0.25" filter="url(#zart)"><line x1="60.67" y1="223" x2="87.67" y2="145" stroke="#000" stroke-width="3.8" /><path d="M60.67 223 q-0.5 3.25 -2.5 13" stroke="#000" stroke-width="4" stroke-linecap="round" fill="none" /></g>
+    <path d="M60.67 223 q-0.5 3.25 -2.5 13" stroke="#bdbdbd" stroke-width="4.8" stroke-linecap="round" fill="none" />
+    <path d="M60.67 223 q-0.5 3.25 -2.5 13" stroke="#f4f4f4" stroke-width="3.8" stroke-linecap="round" fill="none" />
+    <line x1="60.67" y1="223" x2="87.67" y2="145" stroke="#3b4047" stroke-width="3.6" />
+    <line x1="76.33" y1="177.76" x2="79.57" y2="168.4" stroke="#ffffff" stroke-width="3.6" />
+    <line x1="72.01" y1="190.24" x2="72.55" y2="188.68" stroke="#ffffff" stroke-width="3.6" />
+    <line x1="59.67" y1="223" x2="86.67" y2="145" stroke="#fff" stroke-width="0.8" opacity="0.28" />
+    <line x1="86.59" y1="148.12" x2="88.48" y2="142.66" stroke="#0d0d0d" stroke-width="4.6" stroke-linecap="round" />
+  <g transform="translate(2.5 -1)" opacity="0.25" filter="url(#zart)"><line x1="60.67" y1="234.3" x2="87.67" y2="156.3" stroke="#000" stroke-width="3.8" /><path d="M60.67 234.3 q-0.5 -3.25 -2.5 -13" stroke="#000" stroke-width="4" stroke-linecap="round" fill="none" /></g>
+    <path d="M60.67 234.3 q-0.5 -3.25 -2.5 -13" stroke="#141414" stroke-width="3.8" stroke-linecap="round" fill="none" />
+    <line x1="60.67" y1="234.3" x2="87.67" y2="156.3" stroke="#24292f" stroke-width="3.6" />
+    <line x1="76.33" y1="189.06" x2="79.57" y2="179.7" stroke="#7cb342" stroke-width="3.6" />
+    <line x1="72.01" y1="201.54" x2="72.55" y2="199.98" stroke="#7cb342" stroke-width="3.6" />
+    <line x1="59.67" y1="234.3" x2="86.67" y2="156.3" stroke="#fff" stroke-width="0.8" opacity="0.28" />
+    <line x1="86.59" y1="159.42" x2="88.48" y2="153.96" stroke="#0d0d0d" stroke-width="4.6" stroke-linecap="round" />
+  <!-- Preisschilder an der Halteleiste -->
+  <rect x="80" y="56" width="5" height="8" rx="0.8" fill="#fbfbf9" /><rect x="81" y="58" width="1" height="4" fill="#e53935" />
+  <rect x="80" y="90" width="5" height="8" rx="0.8" fill="#fbfbf9" /><rect x="81" y="92" width="1" height="4" fill="#e53935" />
+  <rect x="80" y="124" width="5" height="8" rx="0.8" fill="#fbfbf9" /><rect x="81" y="126" width="1" height="4" fill="#e53935" />
+  <rect x="80" y="158" width="5" height="8" rx="0.8" fill="#fbfbf9" /><rect x="81" y="160" width="1" height="4" fill="#e53935" />
+</svg>

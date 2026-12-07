@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="384" viewBox="0 0 512 384">
+  <!--
+    Geschliffener Betonboden, nahtlos kachelbar (8 × 8 Felder, je 64 × 48).
+    Wolkige Flecken, feines dunkles und helles Korn, Fugen alle 2 Felder,
+    weiche Spiegelungen der Deckenlampen. stitchTiles sorgt dafür, dass das
+    Rauschen an den Rändern genau zusammenpasst.
+  -->
+  <defs>
+    <filter id="wolken" filterUnits="userSpaceOnUse" x="0" y="0" width="512" height="384" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0117 0.0156" numOctaves="4" seed="11" stitchTiles="stitch" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0.30  0 0 0 0 0.29  0 0 0 0 0.27  0.55 0 0 0 -0.2" />
+    </filter>
+    <filter id="flecken" filterUnits="userSpaceOnUse" x="0" y="0" width="512" height="384" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.039 0.052" numOctaves="3" seed="27" stitchTiles="stitch" />
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 0.99  0 0 0 0 0.96  0 0.9 0 0 -0.42" />
+    </filter>
+    <filter id="korn-dunkel" filterUnits="userSpaceOnUse" x="0" y="0" width="512" height="384" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="1.0 1.375" numOctaves="2" seed="4" stitchTiles="stitch" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0.25  0 0 0 0 0.24  0 0 0 0 0.22  2.4 0 0 0 -1.55" />
+    </filter>
+    <filter id="korn-hell" filterUnits="userSpaceOnUse" x="0" y="0" width="512" height="384" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="1.25 1.625" numOctaves="2" seed="9" stitchTiles="stitch" />
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 0.98  0 2.4 0 0 -1.6" />
+    </filter>
+    <filter id="sehrweich" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="13" /></filter>
+  </defs>
+
+  <rect width="512" height="384" fill="#c9c5bd" />
+  <rect width="512" height="384" filter="url(#wolken)" />
+  <rect width="512" height="384" filter="url(#flecken)" />
+  <rect width="512" height="384" filter="url(#korn-dunkel)" />
+  <rect width="512" height="384" filter="url(#korn-hell)" />
+
+  <!-- Spiegelungen der Deckenlampen (wiederholen sich wie echte Lampenreihen) -->
+  <g fill="#fff" filter="url(#sehrweich)">
+    <ellipse cx="128" cy="96" rx="44" ry="15" opacity="0.30" />
+    <ellipse cx="384" cy="96" rx="44" ry="15" opacity="0.26" />
+    <ellipse cx="128" cy="288" rx="44" ry="15" opacity="0.27" />
+    <ellipse cx="384" cy="288" rx="44" ry="15" opacity="0.31" />
+  </g>
+
+  <!-- Sägefugen alle 2 Felder: dunkle Kerbe mit heller Kante -->
+  <g stroke="#958f86" stroke-width="1.1" opacity="0.75">
+    <line x1="64" y1="0" x2="64" y2="384" /><line x1="192" y1="0" x2="192" y2="384" />
+    <line x1="320" y1="0" x2="320" y2="384" /><line x1="448" y1="0" x2="448" y2="384" />
+    <line x1="0" y1="48" x2="512" y2="48" /><line x1="0" y1="144" x2="512" y2="144" />
+    <line x1="0" y1="240" x2="512" y2="240" /><line x1="0" y1="336" x2="512" y2="336" />
+  </g>
+  <g stroke="#ede9e2" stroke-width="0.8" opacity="0.55">
+    <line x1="65.2" y1="0" x2="65.2" y2="384" /><line x1="193.2" y1="0" x2="193.2" y2="384" />
+    <line x1="321.2" y1="0" x2="321.2" y2="384" /><line x1="449.2" y1="0" x2="449.2" y2="384" />
+    <line x1="0" y1="49.1" x2="512" y2="49.1" /><line x1="0" y1="145.1" x2="512" y2="145.1" />
+    <line x1="0" y1="241.1" x2="512" y2="241.1" /><line x1="0" y1="337.1" x2="512" y2="337.1" />
+  </g>
+</svg>

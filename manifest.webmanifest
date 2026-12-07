@@ -1,0 +1,17 @@
+{
+  "name": "Hockey-Shop-Simulator",
+  "short_name": "Hockey-Shop",
+  "description": "Richte deinen eigenen Eishockey-Laden ein, kaufe Stationen und fülle das Sortiment.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#16202b",
+  "theme_color": "#16202b",
+  "icons": [
+    { "src": "symbol/app-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "symbol/app-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "symbol/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

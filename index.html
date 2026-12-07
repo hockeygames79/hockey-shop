@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Kein Browser-Zoom, Vollbild bis in die Ecken (iPhone mit Notch) -->
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <!-- Als App auf den Home-Bildschirm legbar (iPad/iPhone) -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Hockey-Shop" />
+    <meta name="theme-color" content="#16202b" />
+    <!-- Suchmaschinen sollen die Seite nicht aufnehmen: Das Spiel ist für Freunde mit dem Link -->
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <!-- App-Symbol für den Home-Bildschirm und Beschreibung als Web-App -->
+    <link rel="apple-touch-icon" href="./symbol/app-180.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>Hockey-Shop-Simulator</title>
+    <script type="module" crossorigin src="./assets/index-DDPLgg0d.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-VGu8fe79.css">
+  </head>
+  <body>
+    <!-- Hier zeichnet Phaser den Laden -->
+    <div id="spiel"></div>
+
+    <!-- Kopfleiste (HTML über dem Spielfeld) -->
+    <header id="kopfleiste">
+      <div class="logo">
+        <span class="logo-icon">🏒</span>
+        <!-- Name des Ladens, darunter der Sponsor (setzt hud.js, nicht auf der öffentlichen Website) -->
+        <span class="logo-text">
+          <span class="logo-name">Hockey-Shop</span>
+        </span>
+      </div>
+      <div class="kopf-mitte" id="tag-anzeige">Tag 1</div>
+      <div class="kopf-rechts">
+        <div class="geld" id="geld-anzeige">0 €</div>
+        <button id="knopf-ansicht" class="rund-knopf" title="Nahansicht oder ganzer Laden" aria-label="Nahansicht oder ganzer Laden">⤢</button>
+      </div>
+    </header>
+
+    <!-- Kurze Hinweise unter der Kopfleiste (z. B. "Kasse gekauft") -->
+    <div id="info-zeile" class="unsichtbar"></div>
+
+    <!-- Fußleiste: Einrichten-Knopf, Stationskarten, Aktionen (wird in fussleiste.js gefüllt) -->
+    <div id="fussleiste"></div>
+
+  </body>
+</html>

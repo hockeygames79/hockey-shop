@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="192" viewBox="0 0 256 192">
+  <!--
+    Warmer Lichtschein der Deckenlampe auf dem Büroboden.
+    (erzeugt von werkzeuge/buero_grafiken.py – nicht von Hand ändern)
+  -->
+  <defs>
+    <radialGradient id="schein" cx="0.48" cy="0.42" r="0.62">
+      <stop offset="0" stop-color="#fff1d6" stop-opacity="0.34" />
+      <stop offset="0.55" stop-color="#ffe9c4" stop-opacity="0.12" />
+      <stop offset="1" stop-color="#ffe9c4" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="256" height="192" fill="url(#schein)" />
+</svg>
