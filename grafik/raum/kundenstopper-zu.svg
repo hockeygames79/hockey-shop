@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Erzeugt von werkzeuge/kundenstopper_grafiken.py – nicht von Hand ändern -->
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="66" viewBox="0 0 48 66">
+  <defs>
+    <linearGradient id="alu" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#aab2b9"/>
+      <stop offset="0.18" stop-color="#eef1f3"/>
+      <stop offset="0.5" stop-color="#c5ccd2"/>
+      <stop offset="0.82" stop-color="#eef1f3"/>
+      <stop offset="1" stop-color="#8f98a0"/>
+    </linearGradient>
+    <linearGradient id="aluSenkrecht" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2f4f6"/>
+      <stop offset="1" stop-color="#9ea7ae"/>
+    </linearGradient>
+    <linearGradient id="papier" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfbf9"/>
+      <stop offset="1" stop-color="#e9e9e4"/>
+    </linearGradient>
+    <linearGradient id="feld" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e53935"/>
+      <stop offset="0.55" stop-color="#c62828"/>
+      <stop offset="1" stop-color="#8e1b1b"/>
+    </linearGradient>
+    <linearGradient id="folie" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="weich" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="1.2"/>
+    </filter>
+  </defs>
+
+  <!-- Schatten auf dem Gehweg (Licht von oben links) -->
+  <ellipse cx="25.5" cy="63.6" rx="20.5" ry="2.4" fill="#000" opacity="0.32" filter="url(#weich)"/>
+
+  <!-- Hintere Tafel: man sieht ihre Oberkante und die hinteren Beine -->
+  <rect x="7" y="2.2" width="34" height="3" rx="1" fill="#7f8890"/>
+  <rect x="8.5" y="56" width="2.2" height="6.5" fill="#7a838b"/>
+  <rect x="37.3" y="56" width="2.2" height="6.5" fill="#7a838b"/>
+
+  <!-- Vordere Tafel: Aluminium-Rahmen -->
+  <rect x="4.5" y="3.5" width="39" height="53.5" rx="2.2" fill="url(#alu)"/>
+  <rect x="4.5" y="3.5" width="39" height="53.5" rx="2.2" fill="none" stroke="#6f7880" stroke-width="0.6"/>
+  <!-- Gelenk oben in der Mitte -->
+  <rect x="20.5" y="1.4" width="7" height="3.6" rx="1" fill="#59626a"/>
+  <rect x="21.3" y="1.9" width="5.4" height="1" rx="0.5" fill="#9aa3ab"/>
+
+  <!-- Vordere Beine mit Gummifüßen -->
+  <rect x="5.2" y="56" width="3" height="7" fill="url(#aluSenkrecht)"/>
+  <rect x="39.8" y="56" width="3" height="7" fill="url(#aluSenkrecht)"/>
+  <rect x="4.8" y="62" width="3.8" height="2" rx="0.6" fill="#22272b"/>
+  <rect x="39.4" y="62" width="3.8" height="2" rx="0.6" fill="#22272b"/>
+
+  <!-- Plakat -->
+  <rect x="7.5" y="6.5" width="33" height="47.5" fill="url(#papier)"/>
+  <rect x="7.5" y="6.5" width="33" height="47.5" fill="none" stroke="#5f686f" stroke-width="0.5"/>
+
+  <!-- Kopf: Laden-Name in Hockey-Rot, darunter eine Linie -->
+  <text x="24" y="13.4" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="5" font-weight="800"
+        fill="#d32f2f" textLength="27" lengthAdjust="spacingAndGlyphs">HOCKEY-SHOP</text>
+  <rect x="11" y="15.2" width="26" height="0.6" fill="#d32f2f" opacity="0.8"/>
+
+  <!-- Großes Feld mit dem Zustand -->
+  <rect x="9.5" y="18.5" width="29" height="15" rx="1.6" fill="url(#feld)"/>
+  <rect x="9.5" y="18.5" width="29" height="15" rx="1.6" fill="none" stroke="#8e1b1b" stroke-width="0.5"/>
+  <text x="24" y="28.4" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="6.4" font-weight="800"
+        fill="#ffffff" textLength="27" lengthAdjust="spacingAndGlyphs">GESCHLOSSEN</text>
+
+  <!-- Öffnungszeiten und ein Gruß -->
+  <text x="24" y="40.6" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="3.6" font-weight="600"
+        fill="#37474f" textLength="22" lengthAdjust="spacingAndGlyphs">Mo – Sa 9 – 19 Uhr</text>
+  <text x="24" y="47" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="3.4" font-style="italic"
+        fill="#546e7a" textLength="25" lengthAdjust="spacingAndGlyphs">Ab 9 Uhr wieder da</text>
+
+  <!-- Schutzfolie: Spiegelung schräg über dem Plakat -->
+  <polygon points="7.5,6.5 26,6.5 9.5,54 7.5,54" fill="url(#folie)"/>
+  <rect x="7.5" y="6.5" width="33" height="0.8" fill="#ffffff" opacity="0.6"/>
+</svg>
