@@ -14,10 +14,10 @@
 //   herunter. Sie startet dann beim nächsten Öffnen des Spiels.
 // ------------------------------------------------------------
 
-const VERSION = "51a1039faa46";
+const VERSION = "0ff859602693";
 const DATEIEN = [
-  "assets/index-CP_JdY0H.js",
   "assets/index-D9LI6QwN.css",
+  "assets/index-tvtH8kfs.js",
   "favicon.svg",
   "grafik/ausruestungswand-seite.svg",
   "grafik/ausruestungswand-vorn.svg",
@@ -67,6 +67,22 @@ const DATEIEN = [
   "grafik/kasse-hinten.svg",
   "grafik/kasse-seite.svg",
   "grafik/kasse-vorn.svg",
+  "grafik/kunden/kunde-01.svg",
+  "grafik/kunden/kunde-02.svg",
+  "grafik/kunden/kunde-03.svg",
+  "grafik/kunden/kunde-04.svg",
+  "grafik/kunden/kunde-05.svg",
+  "grafik/kunden/kunde-06.svg",
+  "grafik/kunden/kunde-07.svg",
+  "grafik/kunden/kunde-08.svg",
+  "grafik/kunden/kunde-09.svg",
+  "grafik/kunden/kunde-10.svg",
+  "grafik/kunden/kunde-11.svg",
+  "grafik/kunden/kunde-12.svg",
+  "grafik/kunden/kunde-13.svg",
+  "grafik/kunden/kunde-14.svg",
+  "grafik/kunden/kunde-15.svg",
+  "grafik/kunden/kunde-16.svg",
   "grafik/lager-seite.svg",
   "grafik/lager-vorn.svg",
   "grafik/raum/beton.svg",
