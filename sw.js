@@ -14,10 +14,10 @@
 //   herunter. Sie startet dann beim nächsten Öffnen des Spiels.
 // ------------------------------------------------------------
 
-const VERSION = "0ff859602693";
+const VERSION = "b13f3e4ff10a";
 const DATEIEN = [
   "assets/index-D9LI6QwN.css",
-  "assets/index-tvtH8kfs.js",
+  "assets/index-DXoxULHN.js",
   "favicon.svg",
   "grafik/ausruestungswand-seite.svg",
   "grafik/ausruestungswand-vorn.svg",
