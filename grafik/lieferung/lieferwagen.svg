@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="382" height="224" viewBox="0 0 382 224">
+  <!--
+    Lieferwagen (erfundene Firma EIS-EXPRESS), fährt nach rechts. Bild 382 × 224,
+    Fußpunkt = hintere rechte Ecke am Boden (zum Betrachter) bei (0, 220).
+    (erzeugt von werkzeuge/liefer_grafiken.py – nicht von Hand ändern)
+  -->
+  <defs>
+    <filter id="weich" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" /></filter>
+    <filter id="zart" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.1" /></filter>
+    <linearGradient id="glas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5d7387" /><stop offset="0.45" stop-color="#2c3d4d" /><stop offset="0.55" stop-color="#3b5063" />
+      <stop offset="1" stop-color="#1c2731" />
+    </linearGradient>
+    <linearGradient id="lack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" /><stop offset="0.55" stop-color="#eef0f2" /><stop offset="1" stop-color="#d3d7db" />
+    </linearGradient>
+    <linearGradient id="dach" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3e6e9" /><stop offset="1" stop-color="#f7f8f9" />
+    </linearGradient>
+    <linearGradient id="pappeOben" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0ba84" /><stop offset="1" stop-color="#d2a96f" />
+    </linearGradient>
+    <linearGradient id="pappeVorn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c79c62" /><stop offset="1" stop-color="#b48752" />
+    </linearGradient>
+    <linearGradient id="chrom" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f767d" /><stop offset="0.35" stop-color="#eef1f3" /><stop offset="0.65" stop-color="#a3aab2" />
+      <stop offset="1" stop-color="#5a6168" />
+    </linearGradient>
+  </defs>
+  <rect x="-2" y="214" width="384" height="9" fill="#000" opacity="0.45" filter="url(#zart)" />
+  <rect x="-1" y="124" width="380" height="96" fill="#000" opacity="0.25" />
+  <polygon points="0,10 4,2 4,98 0,106" fill="url(#dach)" />
+  <polygon points="4,2 255,2 255,98 4,98" fill="url(#dach)" />
+  <polygon points="255,2 288,10 288,106 255,98" fill="url(#dach)" />
+  <polygon points="288,10 302,14 302,110 288,106" fill="#e9ecef" />
+  <polygon points="302,14 340,54 340,150 302,110" fill="url(#glas)" />
+  <polygon points="340,54 366,61 366,157 340,150" fill="#eceff1" />
+  <polygon points="366,61 378,70 378,166 366,157" fill="#dfe3e6" />
+  <rect x="30" y="6" width="1.2" height="88" fill="#c9ced3" opacity="0.7" />
+  <rect x="66" y="6" width="1.2" height="88" fill="#c9ced3" opacity="0.7" />
+  <rect x="102" y="6" width="1.2" height="88" fill="#c9ced3" opacity="0.7" />
+  <rect x="138" y="6" width="1.2" height="88" fill="#c9ced3" opacity="0.7" />
+  <rect x="174" y="6" width="1.2" height="88" fill="#c9ced3" opacity="0.7" />
+  <rect x="210" y="6" width="1.2" height="88" fill="#c9ced3" opacity="0.7" />
+  <rect x="246" y="6" width="1.2" height="88" fill="#c9ced3" opacity="0.7" />
+  <rect x="4" y="97" width="251" height="1" fill="#fff" opacity="0.9" />
+  <polygon points="302,14 340,54 340,59 302,19" fill="#e6e9ec" />
+  <polygon points="302,105 340,145 340,150 302,110" fill="#e6e9ec" />
+  <polygon points="310,36 318,44 332,104 324,96" fill="#fff" opacity="0.18" />
+  <line x1="337" y1="81" x2="329" y2="55" stroke="#15191d" stroke-width="0.9" />
+  <line x1="337" y1="117" x2="329" y2="91" stroke="#15191d" stroke-width="0.9" />
+  <polygon points="0,106 4,98 255,98 288,106 302,110 340,150 366,157 378,166 378,208 0,208" fill="url(#lack)" />
+  <polyline points="0,106 4,98 255,98 288,106 302,110 340,150 366,157 378,166" fill="none" stroke="#9aa1a8" stroke-width="0.8" />
+  <rect x="6" y="186" width="250" height="9" fill="#1d5fbf" />
+  <rect x="6" y="182.5" width="250" height="2" fill="#d93a32" />
+  <polygon points="256,186 300,186 290,195 256,195" fill="#1d5fbf" />
+  <rect x="4" y="158" width="296" height="0.8" fill="#b9bfc5" opacity="0.8" />
+  <text x="34" y="146" font-family="Arial Black, Helvetica Neue, Arial, sans-serif" font-weight="900" font-style="italic" font-size="27" fill="#123d7a" letter-spacing="0.5">EIS-EXPRESS</text>
+  <text x="37" y="170" font-family="Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="10" fill="#2a2f36">Hockey-Großhandel · Lieferung am nächsten Morgen</text>
+  <ellipse cx="22" cy="136" rx="9" ry="4.2" fill="#1b1b1d" />
+  <ellipse cx="22" cy="134" rx="9" ry="4.2" fill="#2e2f33" />
+  <ellipse cx="22" cy="133.4" rx="7.5" ry="3" fill="#3a3b40" />
+  <rect x="4" y="140" width="6" height="1" fill="#d93a32" />
+  <rect x="5.5" y="136" width="4.5" height="1" fill="#d93a32" />
+  <rect x="7" y="132" width="3" height="1" fill="#d93a32" />
+  <path d="M192 206 V108 H256 V206" fill="none" stroke="#b5bbc1" stroke-width="0.9" />
+  <rect x="198" y="152" width="9" height="2.4" fill="#3d4248" rx="1" />
+  <line x1="258" y1="206" x2="258" y2="108" stroke="#b5bbc1" stroke-width="0.9" />
+  <polygon points="262,116 292,116 322,144 262,144" fill="url(#glas)" />
+  <polygon points="266,120 276,120 268,138 264,138" fill="#fff" opacity="0.18" />
+  <rect x="266" y="150" width="9" height="2.4" fill="#3d4248" rx="1" />
+  <line x1="318" y1="140" x2="322" y2="139" stroke="#25282b" stroke-width="1.6" />
+  <rect x="315" y="125" width="9" height="15" fill="#25282b" rx="1.8" />
+  <rect x="316" y="126" width="3" height="12" fill="#fff" opacity="0.15" rx="1" />
+  <polygon points="364,160 376,164 377,171 364,169" fill="#f4f7fa" />
+  <rect x="350" y="167" width="5" height="2.2" fill="#f39b1a" rx="1" />
+  <rect x="0" y="136" width="3.2" height="48" fill="#c8302c" />
+  <rect x="0" y="136" width="1.2" height="48" fill="#fff" opacity="0.25" />
+  <rect x="354" y="195" width="24" height="13" fill="#3a3e42" rx="2" />
+  <rect x="0" y="197" width="14" height="11" fill="#3a3e42" rx="1.5" />
+  <rect x="112" y="203" width="194" height="5" fill="#3a3e42" />
+  <circle cx="92" cy="203" r="21" fill="#26292c" />
+  <path d="M71 203 A21 21 0 0 1 113 203" fill="none" stroke="#c6cbd0" stroke-width="1" />
+  <circle cx="92" cy="203" r="17" fill="#1b1d1f" />
+  <circle cx="92" cy="203" r="15.8" fill="none" stroke="#33373b" stroke-width="1" />
+  <circle cx="92" cy="203" r="9.5" fill="url(#chrom)" />
+  <circle cx="92" cy="203" r="3.6" fill="#7d848b" />
+  <circle cx="98" cy="203" r="0.9" fill="#4b5157" />
+  <circle cx="93.85" cy="208.71" r="0.9" fill="#4b5157" />
+  <circle cx="87.15" cy="206.53" r="0.9" fill="#4b5157" />
+  <circle cx="87.15" cy="199.47" r="0.9" fill="#4b5157" />
+  <circle cx="93.85" cy="197.29" r="0.9" fill="#4b5157" />
+  <circle cx="326" cy="203" r="21" fill="#26292c" />
+  <path d="M305 203 A21 21 0 0 1 347 203" fill="none" stroke="#c6cbd0" stroke-width="1" />
+  <circle cx="326" cy="203" r="17" fill="#1b1d1f" />
+  <circle cx="326" cy="203" r="15.8" fill="none" stroke="#33373b" stroke-width="1" />
+  <circle cx="326" cy="203" r="9.5" fill="url(#chrom)" />
+  <circle cx="326" cy="203" r="3.6" fill="#7d848b" />
+  <circle cx="332" cy="203" r="0.9" fill="#4b5157" />
+  <circle cx="327.85" cy="208.71" r="0.9" fill="#4b5157" />
+  <circle cx="321.15" cy="206.53" r="0.9" fill="#4b5157" />
+  <circle cx="321.15" cy="199.47" r="0.9" fill="#4b5157" />
+  <circle cx="327.85" cy="197.29" r="0.9" fill="#4b5157" />
+</svg>

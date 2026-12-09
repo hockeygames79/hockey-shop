@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="47.2" height="95.7" viewBox="0 0 47.2 95.7">
+  <!--
+    Blaue Papiertonne 0,66 × 0,8 × 1,1 m, Bild 47.2 × 95.7. Fußpunkt (vordere linke Ecke
+    der Grundfläche am Boden) bei (1.5, 92.7); Deckel und Räder stehen etwas über.
+    (erzeugt von werkzeuge/liefer_grafiken.py – nicht von Hand ändern)
+  -->
+  <defs>
+    <filter id="weich" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" /></filter>
+    <filter id="zart" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.1" /></filter>
+    <linearGradient id="glas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5d7387" /><stop offset="0.45" stop-color="#2c3d4d" /><stop offset="0.55" stop-color="#3b5063" />
+      <stop offset="1" stop-color="#1c2731" />
+    </linearGradient>
+    <linearGradient id="lack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" /><stop offset="0.55" stop-color="#eef0f2" /><stop offset="1" stop-color="#d3d7db" />
+    </linearGradient>
+    <linearGradient id="dach" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3e6e9" /><stop offset="1" stop-color="#f7f8f9" />
+    </linearGradient>
+    <linearGradient id="pappeOben" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0ba84" /><stop offset="1" stop-color="#d2a96f" />
+    </linearGradient>
+    <linearGradient id="pappeVorn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c79c62" /><stop offset="1" stop-color="#b48752" />
+    </linearGradient>
+    <linearGradient id="chrom" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f767d" /><stop offset="0.35" stop-color="#eef1f3" /><stop offset="0.65" stop-color="#a3aab2" />
+      <stop offset="1" stop-color="#5a6168" />
+    </linearGradient>
+    <linearGradient id="tonneVorn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3d86d6" /><stop offset="0.45" stop-color="#1f62b3" /><stop offset="1" stop-color="#164a8a" /></linearGradient>
+    <linearGradient id="tonneDeckel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f62b3" /><stop offset="1" stop-color="#3d86d6" /></linearGradient>
+  </defs>
+  <rect x="4.5" y="56.3" width="44.2" height="38.4" rx="6" fill="#000" opacity="0.32" filter="url(#weich)" />
+  <polygon points="2.1,42.9 43.1,42.9 40.5,91.2 4.7,91.2" fill="url(#tonneVorn)" />
+  <line x1="10.3" y1="48.9" x2="11.86" y2="83.7" stroke="#0f3566" stroke-width="0.7" opacity="0.35" />
+  <line x1="11" y1="48.9" x2="12.56" y2="83.7" stroke="#ffffff" stroke-width="0.4" opacity="0.12" />
+  <line x1="22.6" y1="48.9" x2="22.6" y2="83.7" stroke="#0f3566" stroke-width="0.7" opacity="0.35" />
+  <line x1="23.3" y1="48.9" x2="23.3" y2="83.7" stroke="#ffffff" stroke-width="0.4" opacity="0.12" />
+  <line x1="34.9" y1="48.9" x2="33.34" y2="83.7" stroke="#0f3566" stroke-width="0.7" opacity="0.35" />
+  <line x1="35.6" y1="48.9" x2="34.04" y2="83.7" stroke="#ffffff" stroke-width="0.4" opacity="0.12" />
+  <polygon points="4.1,83.7 41.1,83.7 40.5,91.2 4.7,91.2" fill="#0f3566" opacity="0.35" />
+  <ellipse cx="3.7" cy="83.5" rx="3.2" ry="5.2" fill="#1c1e21" />
+  <ellipse cx="3.7" cy="83.5" rx="1.4" ry="2.3" fill="#5f656b" />
+  <ellipse cx="3.3" cy="82.7" rx="0.5" ry="0.8" fill="#ffffff" opacity="0.3" />
+  <ellipse cx="41.5" cy="83.5" rx="3.2" ry="5.2" fill="#1c1e21" />
+  <ellipse cx="41.5" cy="83.5" rx="1.4" ry="2.3" fill="#5f656b" />
+  <ellipse cx="41.1" cy="82.7" rx="0.5" ry="0.8" fill="#ffffff" opacity="0.3" />
+  <line x1="5.5" y1="87.5" x2="39.7" y2="87.5" stroke="#2b2e32" stroke-width="1.6" />
+  <rect x="6" y="44.7" width="33.2" height="3.4" rx="1.6" fill="#0f3566" />
+  <rect x="7" y="44.9" width="31.2" height="0.8" rx="0.4" fill="#ffffff" opacity="0.25" />
+  <polygon points="0,0.5 45.2,0.5 45.2,41.1 0,41.1" fill="url(#tonneDeckel)" />
+  <polygon points="0,41.1 45.2,41.1 45.2,45.3 0,45.3" fill="#1f62b3" />
+  <polygon points="0,44.1 45.2,44.1 45.2,45.3 0,45.3" fill="#0f3566" opacity="0.6" />
+  <rect x="8" y="41.5" width="4" height="3.4" fill="#0f3566" rx="0.8" />
+  <rect x="33.2" y="41.5" width="4" height="3.4" fill="#0f3566" rx="0.8" />
+  <line x1="0" y1="40.8" x2="45.2" y2="40.8" stroke="#9cc6f2" stroke-width="0.7" opacity="0.8" />
+  <polygon points="4.5,4.5 40.7,4.5 40.7,36.9 4.5,36.9" fill="none" stroke="#164a8a" stroke-width="0.7" opacity="0.6" />
+  <rect x="15.6" y="2.1" width="14" height="2.2" fill="#0f3566" rx="1.1" opacity="0.7" />
+  <rect x="10.6" y="16.9" width="24" height="9.6" fill="#000" rx="1.6" opacity="0.18" transform="translate(0.5 0.7)" />
+  <rect x="10.6" y="16.9" width="24" height="9.6" fill="#f7f9fb" rx="1.6" />
+  <path d="M13 19.3 A2.9 2.9 0 0 1 16.8 20.3" fill="none" stroke="#1f62b3" stroke-width="0.8" transform="rotate(0 14.6 21.7)" />
+  <path d="M15.8 19.3 L17.2 20.7 L15.3 21 Z" fill="#1f62b3" transform="rotate(0 14.6 21.7)" />
+  <path d="M13 19.3 A2.9 2.9 0 0 1 16.8 20.3" fill="none" stroke="#1f62b3" stroke-width="0.8" transform="rotate(120 14.6 21.7)" />
+  <path d="M15.8 19.3 L17.2 20.7 L15.3 21 Z" fill="#1f62b3" transform="rotate(120 14.6 21.7)" />
+  <path d="M13 19.3 A2.9 2.9 0 0 1 16.8 20.3" fill="none" stroke="#1f62b3" stroke-width="0.8" transform="rotate(240 14.6 21.7)" />
+  <path d="M15.8 19.3 L17.2 20.7 L15.3 21 Z" fill="#1f62b3" transform="rotate(240 14.6 21.7)" />
+  <text x="26" y="23.1" font-family="Helvetica, Arial, sans-serif" font-size="3.9" font-weight="700" fill="#1f62b3" text-anchor="middle" letter-spacing="0.2">PAPIER</text>
+  <polygon points="0,0.5 45.2,0.5 45.2,41.1 0,41.1" fill="none" stroke="#0f3566" stroke-width="0.5" />
+  <polygon points="2.1,42.9 43.1,42.9 40.5,91.2 4.7,91.2" fill="none" stroke="#0f3566" stroke-width="0.5" opacity="0.7" />
+</svg>

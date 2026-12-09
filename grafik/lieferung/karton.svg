@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="25.6" height="49" viewBox="0 0 25.6 49">
+  <!--
+    Karton 40 × 60 × 40 cm, Bild 25.6 × 49. Fußpunkt (vordere linke Ecke am Boden)
+    bei (0, 48.5); Mitte des Aufklebers oben bei (12.8, 14.9).
+    (erzeugt von werkzeuge/liefer_grafiken.py – nicht von Hand ändern)
+  -->
+  <defs>
+    <filter id="weich" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" /></filter>
+    <filter id="zart" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.1" /></filter>
+    <linearGradient id="glas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5d7387" /><stop offset="0.45" stop-color="#2c3d4d" /><stop offset="0.55" stop-color="#3b5063" />
+      <stop offset="1" stop-color="#1c2731" />
+    </linearGradient>
+    <linearGradient id="lack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" /><stop offset="0.55" stop-color="#eef0f2" /><stop offset="1" stop-color="#d3d7db" />
+    </linearGradient>
+    <linearGradient id="dach" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3e6e9" /><stop offset="1" stop-color="#f7f8f9" />
+    </linearGradient>
+    <linearGradient id="pappeOben" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0ba84" /><stop offset="1" stop-color="#d2a96f" />
+    </linearGradient>
+    <linearGradient id="pappeVorn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c79c62" /><stop offset="1" stop-color="#b48752" />
+    </linearGradient>
+    <linearGradient id="chrom" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f767d" /><stop offset="0.35" stop-color="#eef1f3" /><stop offset="0.65" stop-color="#a3aab2" />
+      <stop offset="1" stop-color="#5a6168" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0.5" width="25.6" height="28.8" fill="url(#pappeOben)" />
+  <rect x="0" y="29.3" width="25.6" height="19.2" fill="url(#pappeVorn)" />
+  <rect x="0" y="28.4" width="25.6" height="0.9" fill="#f2d7a6" opacity="0.7" />
+  <rect x="10.5" y="0.5" width="4.6" height="28.8" fill="#e8cd98" opacity="0.9" />
+  <rect x="10.5" y="29.3" width="4.6" height="5.2" fill="#d6b57f" opacity="0.95" />
+  <rect x="11.2" y="0.5" width="0.7" height="34" fill="#fff" opacity="0.35" />
+  <line x1="12.8" y1="1" x2="12.8" y2="28.8" stroke="#8d6a3c" stroke-width="0.35" opacity="0.5" />
+  <rect x="4.8" y="7.9" width="16" height="14" fill="#000" opacity="0.16" rx="1.6" transform="translate(0.6 0.8)" />
+  <rect x="4.8" y="7.9" width="16" height="14" fill="#fbfaf6" rx="1.6" />
+  <rect x="4.8" y="7.9" width="16" height="14" fill="none" rx="1.6" stroke="#b9b2a4" stroke-width="0.4" />
+  <rect x="2" y="36.5" width="8.2" height="6.4" fill="#f7f5ef" />
+  <rect x="2" y="36.5" width="8.2" height="1.3" fill="#d8d3c6" />
+  <rect x="2.8" y="38.7" width="0.5" height="3.3" fill="#2b2b2b" opacity="0.85" />
+  <rect x="3.85" y="38.7" width="0.3" height="3.3" fill="#2b2b2b" opacity="0.85" />
+  <rect x="4.9" y="38.7" width="0.6" height="3.3" fill="#2b2b2b" opacity="0.85" />
+  <rect x="5.95" y="38.7" width="0.3" height="3.3" fill="#2b2b2b" opacity="0.85" />
+  <rect x="7" y="38.7" width="0.4" height="3.3" fill="#2b2b2b" opacity="0.85" />
+  <rect x="8.05" y="38.7" width="0.6" height="3.3" fill="#2b2b2b" opacity="0.85" />
+  <rect x="9.1" y="38.7" width="0.3" height="3.3" fill="#2b2b2b" opacity="0.85" />
+  <path d="M17.5 45.5 V39.9 M16.2 41.3 L17.5 39.7 L18.8 41.3" fill="none" stroke="#5a3f22" stroke-width="0.6" opacity="0.75" />
+  <path d="M20.6 45.5 V39.9 M19.3 41.3 L20.6 39.7 L21.9 41.3" fill="none" stroke="#5a3f22" stroke-width="0.6" opacity="0.75" />
+  <rect x="0" y="0.5" width="0.6" height="48" fill="#fff" opacity="0.18" />
+  <rect x="24.9" y="0.5" width="0.7" height="48" fill="#5a3f22" opacity="0.35" />
+  <rect x="0" y="47.7" width="25.6" height="0.8" fill="#3d2a15" opacity="0.45" />
+  <rect x="0" y="0.5" width="25.6" height="48" fill="none" stroke="#6e4f2a" stroke-width="0.45" />
+</svg>

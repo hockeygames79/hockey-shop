@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="51.2" height="65.5" viewBox="0 0 51.2 65.5">
+  <!--
+    Europalette 0,8 × 1,2 m, Bild 51.2 × 65.5, Fußpunkt bei (0, 65).
+    Bretter und Klötze aus hellem Holz, ohne Stempel.
+    (erzeugt von werkzeuge/liefer_grafiken.py – nicht von Hand ändern)
+  -->
+  <defs>
+    <filter id="weich" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.4" /></filter>
+    <filter id="zart" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.1" /></filter>
+    <linearGradient id="glas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5d7387" /><stop offset="0.45" stop-color="#2c3d4d" /><stop offset="0.55" stop-color="#3b5063" />
+      <stop offset="1" stop-color="#1c2731" />
+    </linearGradient>
+    <linearGradient id="lack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" /><stop offset="0.55" stop-color="#eef0f2" /><stop offset="1" stop-color="#d3d7db" />
+    </linearGradient>
+    <linearGradient id="dach" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3e6e9" /><stop offset="1" stop-color="#f7f8f9" />
+    </linearGradient>
+    <linearGradient id="pappeOben" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0ba84" /><stop offset="1" stop-color="#d2a96f" />
+    </linearGradient>
+    <linearGradient id="pappeVorn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c79c62" /><stop offset="1" stop-color="#b48752" />
+    </linearGradient>
+    <linearGradient id="chrom" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f767d" /><stop offset="0.35" stop-color="#eef1f3" /><stop offset="0.65" stop-color="#a3aab2" />
+      <stop offset="1" stop-color="#5a6168" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0.5" width="51.2" height="57.6" fill="#4a3620" />
+  <rect x="0" y="1.56" width="51.2" height="9.3" fill="#9c7f52" />
+  <rect x="0" y="25.71" width="51.2" height="9.3" fill="#9c7f52" />
+  <rect x="0" y="49.86" width="51.2" height="9.3" fill="#9c7f52" />
+  <rect x="0" y="0.5" width="9.3" height="57.6" fill="#d6bb87" />
+  <rect x="0" y="0.5" width="0.6" height="57.6" fill="#e4cc9c" opacity="0.9" />
+  <rect x="8.8" y="0.5" width="0.5" height="57.6" fill="#b89a66" opacity="0.8" />
+  <line x1="2.79" y1="2" x2="3.19" y2="56.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <line x1="5.12" y1="5" x2="5.52" y2="52.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <line x1="7.25" y1="8" x2="7.65" y2="48.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <circle cx="4.65" cy="5.1" r="0.45" fill="#5b5148" />
+  <circle cx="4.65" cy="29.3" r="0.45" fill="#5b5148" />
+  <circle cx="4.65" cy="53.5" r="0.45" fill="#5b5148" />
+  <rect x="13.9" y="0.5" width="6.4" height="57.6" fill="#d6bb87" />
+  <rect x="13.9" y="0.5" width="0.6" height="57.6" fill="#e4cc9c" opacity="0.9" />
+  <rect x="19.8" y="0.5" width="0.5" height="57.6" fill="#b89a66" opacity="0.8" />
+  <line x1="15.82" y1="2" x2="16.22" y2="56.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <line x1="17.42" y1="5" x2="17.82" y2="52.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <line x1="18.89" y1="8" x2="19.29" y2="48.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <circle cx="17.1" cy="5.1" r="0.45" fill="#5b5148" />
+  <circle cx="17.1" cy="29.3" r="0.45" fill="#5b5148" />
+  <circle cx="17.1" cy="53.5" r="0.45" fill="#5b5148" />
+  <rect x="20.95" y="0.5" width="9.3" height="57.6" fill="#d6bb87" />
+  <rect x="20.95" y="0.5" width="0.6" height="57.6" fill="#e4cc9c" opacity="0.9" />
+  <rect x="29.75" y="0.5" width="0.5" height="57.6" fill="#b89a66" opacity="0.8" />
+  <line x1="23.74" y1="2" x2="24.14" y2="56.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <line x1="26.07" y1="5" x2="26.46" y2="52.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <line x1="28.2" y1="8" x2="28.6" y2="48.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <circle cx="25.6" cy="5.1" r="0.45" fill="#5b5148" />
+  <circle cx="25.6" cy="29.3" r="0.45" fill="#5b5148" />
+  <circle cx="25.6" cy="53.5" r="0.45" fill="#5b5148" />
+  <rect x="30.9" y="0.5" width="6.4" height="57.6" fill="#d6bb87" />
+  <rect x="30.9" y="0.5" width="0.6" height="57.6" fill="#e4cc9c" opacity="0.9" />
+  <rect x="36.8" y="0.5" width="0.5" height="57.6" fill="#b89a66" opacity="0.8" />
+  <line x1="32.82" y1="2" x2="33.22" y2="56.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <line x1="34.42" y1="5" x2="34.82" y2="52.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <line x1="35.89" y1="8" x2="36.29" y2="48.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <circle cx="34.1" cy="5.1" r="0.45" fill="#5b5148" />
+  <circle cx="34.1" cy="29.3" r="0.45" fill="#5b5148" />
+  <circle cx="34.1" cy="53.5" r="0.45" fill="#5b5148" />
+  <rect x="41.9" y="0.5" width="9.3" height="57.6" fill="#d6bb87" />
+  <rect x="41.9" y="0.5" width="0.6" height="57.6" fill="#e4cc9c" opacity="0.9" />
+  <rect x="50.7" y="0.5" width="0.5" height="57.6" fill="#b89a66" opacity="0.8" />
+  <line x1="44.69" y1="2" x2="45.09" y2="56.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <line x1="47.02" y1="5" x2="47.41" y2="52.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <line x1="49.15" y1="8" x2="49.55" y2="48.1" stroke="#a8895a" stroke-width="0.3" opacity="0.55" />
+  <circle cx="46.55" cy="5.1" r="0.45" fill="#5b5148" />
+  <circle cx="46.55" cy="29.3" r="0.45" fill="#5b5148" />
+  <circle cx="46.55" cy="53.5" r="0.45" fill="#5b5148" />
+  <rect x="0" y="58.1" width="51.2" height="6.9" fill="#241a10" />
+  <rect x="0" y="63.94" width="9.3" height="1.06" fill="#c3a673" />
+  <rect x="0.3" y="60.2" width="8.7" height="3.74" fill="#c09f68" />
+  <rect x="0.3" y="60.2" width="0.6" height="3.74" fill="#e1c796" opacity="0.7" />
+  <rect x="20.95" y="63.94" width="9.3" height="1.06" fill="#c3a673" />
+  <rect x="21.25" y="60.2" width="8.7" height="3.74" fill="#c09f68" />
+  <rect x="21.25" y="60.2" width="0.6" height="3.74" fill="#e1c796" opacity="0.7" />
+  <rect x="41.9" y="63.94" width="9.3" height="1.06" fill="#c3a673" />
+  <rect x="42.2" y="60.2" width="8.7" height="3.74" fill="#c09f68" />
+  <rect x="42.2" y="60.2" width="0.6" height="3.74" fill="#e1c796" opacity="0.7" />
+  <rect x="0" y="59.14" width="51.2" height="1.06" fill="#cfb27e" />
+  <rect x="0" y="58.1" width="9.3" height="1.04" fill="#dcc291" />
+  <rect x="13.9" y="58.1" width="6.4" height="1.04" fill="#dcc291" />
+  <rect x="20.95" y="58.1" width="9.3" height="1.04" fill="#dcc291" />
+  <rect x="30.9" y="58.1" width="6.4" height="1.04" fill="#dcc291" />
+  <rect x="41.9" y="58.1" width="9.3" height="1.04" fill="#dcc291" />
+  <rect x="0" y="58.1" width="51.2" height="0.5" fill="#fff" opacity="0.35" />
+</svg>

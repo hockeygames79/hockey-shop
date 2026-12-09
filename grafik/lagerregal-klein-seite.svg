@@ -78,31 +78,31 @@
   <rect x="42" y="109.25" width="13" height="43.5" fill="#000" opacity="0.12" filter="url(#hauch)" />
   <rect x="12.67" y="133.25" width="42.33" height="0.6" fill="#000" opacity="0.12" />
   <rect x="10.67" y="109.25" width="2.8" height="43.5" fill="#e8742b" />
-  <rect x="10.67" y="152.75" width="2.8" height="5" fill="#c2591f" />
   <rect x="53.2" y="109.25" width="2.8" height="43.5" fill="#c2591f" />
-  <rect x="53.2" y="152.75" width="2.8" height="5" fill="#9e4718" />
   <rect x="12.67" y="79.25" width="42.33" height="43.5" fill="#c9a877" />
   <rect x="12.67" y="79.25" width="0.8" height="43.5" fill="#fff" opacity="0.2" />
   <rect x="42" y="79.25" width="13" height="43.5" fill="#000" opacity="0.12" filter="url(#hauch)" />
   <rect x="12.67" y="103.25" width="42.33" height="0.6" fill="#000" opacity="0.12" />
   <rect x="10.67" y="79.25" width="2.8" height="43.5" fill="#e8742b" />
-  <rect x="10.67" y="122.75" width="2.8" height="5" fill="#c2591f" />
   <rect x="53.2" y="79.25" width="2.8" height="43.5" fill="#c2591f" />
-  <rect x="53.2" y="122.75" width="2.8" height="5" fill="#9e4718" />
   <rect x="12.67" y="49.25" width="42.33" height="43.5" fill="#c9a877" />
   <rect x="12.67" y="49.25" width="0.8" height="43.5" fill="#fff" opacity="0.2" />
   <rect x="42" y="49.25" width="13" height="43.5" fill="#000" opacity="0.12" filter="url(#hauch)" />
   <rect x="12.67" y="73.25" width="42.33" height="0.6" fill="#000" opacity="0.12" />
   <rect x="10.67" y="49.25" width="2.8" height="43.5" fill="#e8742b" />
-  <rect x="10.67" y="92.75" width="2.8" height="5" fill="#c2591f" />
   <rect x="53.2" y="49.25" width="2.8" height="43.5" fill="#c2591f" />
-  <rect x="53.2" y="92.75" width="2.8" height="5" fill="#9e4718" />
   <rect x="12.67" y="19.25" width="42.33" height="43.5" fill="#c9a877" />
   <rect x="12.67" y="19.25" width="0.8" height="43.5" fill="#fff" opacity="0.2" />
   <rect x="12.67" y="43.25" width="42.33" height="0.6" fill="#000" opacity="0.12" />
   <rect x="10.67" y="19.25" width="2.8" height="43.5" fill="#e8742b" />
-  <rect x="10.67" y="62.75" width="2.8" height="5" fill="#c2591f" />
   <rect x="53.2" y="19.25" width="2.8" height="43.5" fill="#c2591f" />
+  <rect x="10.67" y="152.75" width="2.8" height="5" fill="#c2591f" />
+  <rect x="53.2" y="152.75" width="2.8" height="5" fill="#9e4718" />
+  <rect x="10.67" y="122.75" width="2.8" height="5" fill="#c2591f" />
+  <rect x="53.2" y="122.75" width="2.8" height="5" fill="#9e4718" />
+  <rect x="10.67" y="92.75" width="2.8" height="5" fill="#c2591f" />
+  <rect x="53.2" y="92.75" width="2.8" height="5" fill="#9e4718" />
+  <rect x="10.67" y="62.75" width="2.8" height="5" fill="#c2591f" />
   <rect x="53.2" y="62.75" width="2.8" height="5" fill="#9e4718" />
   <rect x="10.67" y="53.75" width="3.5" height="104" fill="#1f5fa8" />
   <rect x="10.67" y="53.75" width="0.9" height="104" fill="#fff" opacity="0.25" />
