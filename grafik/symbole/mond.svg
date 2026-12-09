@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Symbol „mond“ – erzeugt von werkzeuge/symbole_grafiken.py -->
+  <defs><radialGradient id="mond-mond" cx="0.3" cy="0.45" r="0.85"><stop offset="0" stop-color="#fffbe6"/><stop offset="0.6" stop-color="#ffe58a"/><stop offset="1" stop-color="#e8b830"/></radialGradient><filter id="mond-weich" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.13"/></filter></defs>
+  <g transform="translate(24 24) scale(0.97) translate(-24 -25)">
+  <g transform="translate(1.23 1.85)" opacity="0.35" filter="url(#mond-weich)"><g fill="#000"><path d="M37.03 30.66 A17 17 0 1 1 20.51 8.01 A14.2 14.2 0 0 0 37.03 30.66 Z"/><path d="M36 21.6 Q36 25.4 39.8 25.4 Q36 25.4 36 29.2 Q36 25.4 32.2 25.4 Q36 25.4 36 21.6 Z"/><path d="M41.4 10.4 Q41.4 13 44 13 Q41.4 13 41.4 15.6 Q41.4 13 38.8 13 Q41.4 13 41.4 10.4 Z"/></g><g fill="none" stroke="#000" stroke-linecap="round"></g></g>
+  <g fill="#fff" stroke="#fff" stroke-width="3.69" stroke-linejoin="round"><path d="M37.03 30.66 A17 17 0 1 1 20.51 8.01 A14.2 14.2 0 0 0 37.03 30.66 Z"/><path d="M36 21.6 Q36 25.4 39.8 25.4 Q36 25.4 36 29.2 Q36 25.4 32.2 25.4 Q36 25.4 36 21.6 Z"/><path d="M41.4 10.4 Q41.4 13 44 13 Q41.4 13 41.4 15.6 Q41.4 13 38.8 13 Q41.4 13 41.4 10.4 Z"/></g>
+  <path d="M37.03 30.66 A17 17 0 1 1 20.51 8.01 A14.2 14.2 0 0 0 37.03 30.66 Z" fill="url(#mond-mond)" stroke="#d39e14" stroke-width="0.6"/>
+  <circle cx="13" cy="29" r="1.6" fill="#e8c24a" opacity="0.6"/><circle cx="17.6" cy="35.4" r="1.1" fill="#e8c24a" opacity="0.6"/>
+  <path d="M36 21.6 Q36 25.4 39.8 25.4 Q36 25.4 36 29.2 Q36 25.4 32.2 25.4 Q36 25.4 36 21.6 Z" fill="#fff3b0" stroke="#d39e14" stroke-width="0.5"/><path d="M41.4 10.4 Q41.4 13 44 13 Q41.4 13 41.4 15.6 Q41.4 13 38.8 13 Q41.4 13 41.4 10.4 Z" fill="#fff3b0" stroke="#d39e14" stroke-width="0.5"/>
+  </g>
+</svg>

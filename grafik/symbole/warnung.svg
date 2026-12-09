@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Symbol „warnung“ – erzeugt von werkzeuge/symbole_grafiken.py -->
+  <defs><linearGradient id="warnung-gelb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff176"/><stop offset="1" stop-color="#ffb300"/></linearGradient><filter id="warnung-weich" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.32"/></filter></defs>
+  <g transform="translate(24 24) scale(0.83) translate(-24 -22.3)">
+  <g transform="translate(1.44 2.16)" opacity="0.35" filter="url(#warnung-weich)"><g fill="#000"><path d="M21.2 5.6 Q24 1 26.8 5.6 L45 37.8 Q47.4 42.4 42.2 42.4 L5.8 42.4 Q0.6 42.4 3 37.8 Z"/></g><g fill="none" stroke="#000" stroke-linecap="round"></g></g>
+  <g fill="#fff" stroke="#fff" stroke-width="4.32" stroke-linejoin="round"><path d="M21.2 5.6 Q24 1 26.8 5.6 L45 37.8 Q47.4 42.4 42.2 42.4 L5.8 42.4 Q0.6 42.4 3 37.8 Z"/></g>
+  <path d="M21.2 5.6 Q24 1 26.8 5.6 L45 37.8 Q47.4 42.4 42.2 42.4 L5.8 42.4 Q0.6 42.4 3 37.8 Z" fill="#1d2024"/>
+  <path d="M22.4 10.8 Q24 8 25.6 10.8 L40.4 36.4 Q41.8 39 38.8 39 L9.2 39 Q6.2 39 7.6 36.4 Z" fill="url(#warnung-gelb)"/>
+  <path d="M21.7 17 L21.7 28.6 C21.7 31.67 26.3 31.67 26.3 28.6 L26.3 17 C26.3 13.93 21.7 13.93 21.7 17 Z" fill="#1d2024"/>
+  <path d="M21.7 34 A2.3 2.3 0 1 0 26.3 34 A2.3 2.3 0 1 0 21.7 34 Z" fill="#1d2024"/>
+  </g>
+</svg>

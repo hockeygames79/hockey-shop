@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Symbol „hose“ – erzeugt von werkzeuge/symbole_grafiken.py -->
+  <defs><linearGradient id="hose-stoff" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a4047"/><stop offset="0.5" stop-color="#22262b"/><stop offset="1" stop-color="#121417"/></linearGradient><filter id="hose-weich" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="0.94"/></filter></defs>
+  <g transform="translate(24 24) scale(1.17) translate(-24 -24.5)">
+  <g transform="translate(1.02 1.53)" opacity="0.35" filter="url(#hose-weich)"><g fill="#000"><path d="M10 8 L38 8 L40.5 38 Q40.6 40 38.6 40.2 L27.6 41 Q26 41 25.8 39.4 L24.4 24 Q24 22.6 23.6 24 L22.2 39.4 Q22 41 20.4 41 L9.4 40.2 Q7.4 40 7.5 38 Z"/></g><g fill="none" stroke="#000" stroke-linecap="round"></g></g>
+  <g fill="#fff" stroke="#fff" stroke-width="3.06" stroke-linejoin="round"><path d="M10 8 L38 8 L40.5 38 Q40.6 40 38.6 40.2 L27.6 41 Q26 41 25.8 39.4 L24.4 24 Q24 22.6 23.6 24 L22.2 39.4 Q22 41 20.4 41 L9.4 40.2 Q7.4 40 7.5 38 Z"/></g>
+  <path d="M10 8 L38 8 L40.5 38 Q40.6 40 38.6 40.2 L27.6 41 Q26 41 25.8 39.4 L24.4 24 Q24 22.6 23.6 24 L22.2 39.4 Q22 41 20.4 41 L9.4 40.2 Q7.4 40 7.5 38 Z" fill="url(#hose-stoff)"/>
+  <path d="M10 8 L38 8 L38.3 12.6 L9.7 12.6 Z" fill="#101214"/>
+  <path d="M13 8.4 L13 12.2 M19 8.4 L19 12.2 M29 8.4 L29 12.2 M35 8.4 L35 12.2" stroke="#c9cdd2" stroke-width="1.2"/>
+  <path d="M11.4 13 L9.2 38.6 M36.6 13 L38.8 38.6" stroke="#ffffff" stroke-width="1.6"/>
+  <path d="M13 13 L11 38.8 M35 13 L37 38.8" stroke="#e53935" stroke-width="1"/>
+  <path d="M8 35.6 L22.6 36.4 M25.4 36.4 L40.2 35.6" stroke="#0b0c0e" stroke-width="1.6"/>
+  <path d="M24 13.4 L24 21.6" stroke="#4a5158" stroke-width="0.7"/>
+  </g>
+</svg>

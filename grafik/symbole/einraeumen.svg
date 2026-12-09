@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Symbol „einraeumen“ – erzeugt von werkzeuge/symbole_grafiken.py -->
+  <defs><linearGradient id="einraeumen-fach" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a90d9"/><stop offset="1" stop-color="#174a8a"/></linearGradient><linearGradient id="einraeumen-innen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3566"/><stop offset="1" stop-color="#1f62b3"/></linearGradient><linearGradient id="einraeumen-pfeil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#81d684"/><stop offset="1" stop-color="#2e7d32"/></linearGradient><filter id="einraeumen-weich" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.18"/></filter></defs>
+  <g transform="translate(24 24) scale(0.93) translate(-24 -24)">
+  <g transform="translate(1.29 1.94)" opacity="0.35" filter="url(#einraeumen-weich)"><g fill="#000"><path d="M8.4 25.6 L39.6 25.6 L43 31 L5 31 Z"/><path d="M5 30.6 L43 30.6 L40.4 43.4 Q40 45 38.4 45 L9.6 45 Q8 45 7.6 43.4 Z"/><path d="M19.4 3 L28.6 3 L28.6 15.6 L35 15.6 L24 29.6 L13 15.6 L19.4 15.6 Z"/></g><g fill="none" stroke="#000" stroke-linecap="round"></g></g>
+  <g fill="#fff" stroke="#fff" stroke-width="3.88" stroke-linejoin="round"><path d="M8.4 25.6 L39.6 25.6 L43 31 L5 31 Z"/><path d="M5 30.6 L43 30.6 L40.4 43.4 Q40 45 38.4 45 L9.6 45 Q8 45 7.6 43.4 Z"/><path d="M19.4 3 L28.6 3 L28.6 15.6 L35 15.6 L24 29.6 L13 15.6 L19.4 15.6 Z"/></g>
+  <path d="M8.4 25.6 L39.6 25.6 L43 31 L5 31 Z" fill="url(#einraeumen-innen)"/>
+  <path d="M19.4 3 L28.6 3 L28.6 15.6 L35 15.6 L24 29.6 L13 15.6 L19.4 15.6 Z" fill="url(#einraeumen-pfeil)" stroke="#1b5e20" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M20.6 4.4 L20.6 16" stroke="#ffffff" stroke-width="0.9" opacity="0.4"/>
+  <path d="M5 30.6 L43 30.6 L40.4 43.4 Q40 45 38.4 45 L9.6 45 Q8 45 7.6 43.4 Z" fill="url(#einraeumen-fach)"/>
+  <path d="M5.6 31.4 L42.4 31.4" stroke="#ffffff" stroke-width="0.9" opacity="0.5"/>
+  <rect x="18" y="35.4" width="12" height="4.6" rx="0.8" fill="#ffffff" opacity="0.9"/>
+  </g>
+</svg>

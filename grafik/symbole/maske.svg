@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Symbol „maske“ – erzeugt von werkzeuge/symbole_grafiken.py -->
+  <defs><radialGradient id="maske-schale" cx="0.38" cy="0.3" r="0.8"><stop offset="0" stop-color="#ffffff"/><stop offset="0.6" stop-color="#e9ecef"/><stop offset="1" stop-color="#a9b1b8"/></radialGradient><linearGradient id="maske-hals" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7e7f2"/><stop offset="1" stop-color="#9fbad0"/></linearGradient><filter id="maske-weich" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.25"/></filter></defs>
+  <g transform="translate(24 24) scale(0.88) translate(-24 -25.1)">
+  <g transform="translate(1.36 2.04)" opacity="0.35" filter="url(#maske-weich)"><g fill="#000"><path d="M24 3 C34 3 40 10 40 21 C40 30 37 37 31 41 L17 41 C11 37 8 30 8 21 C8 10 14 3 24 3 Z"/><path d="M18.5 40 L29.5 40 L28.3 46.2 Q24 47.2 19.7 46.2 Z"/></g><g fill="none" stroke="#000" stroke-linecap="round"></g></g>
+  <g fill="#fff" stroke="#fff" stroke-width="4.08" stroke-linejoin="round"><path d="M24 3 C34 3 40 10 40 21 C40 30 37 37 31 41 L17 41 C11 37 8 30 8 21 C8 10 14 3 24 3 Z"/><path d="M18.5 40 L29.5 40 L28.3 46.2 Q24 47.2 19.7 46.2 Z"/></g>
+  <path d="M18.5 40 L29.5 40 L28.3 46.2 Q24 47.2 19.7 46.2 Z" fill="url(#maske-hals)" fill-opacity="0.9" stroke="#8aa4b8" stroke-width="0.5"/>
+  <path d="M24 3 C34 3 40 10 40 21 C40 30 37 37 31 41 L17 41 C11 37 8 30 8 21 C8 10 14 3 24 3 Z" fill="url(#maske-schale)"/>
+  <path d="M12 9.5 Q24 3.6 36 9.5 L34.6 12.2 Q24 7.4 13.4 12.2 Z" fill="#e53935"/>
+  <path d="M10.4 14 Q11.6 11.8 13.4 12.2 L12.2 22 Q10.6 19 10.4 14 Z M37.6 14 Q36.4 11.8 34.6 12.2 L35.8 22 Q37.4 19 37.6 14 Z" fill="#1d3a6b"/>
+  <path d="M14 15 Q24 12.6 34 15 L34 33 Q32 38.6 24 39.2 Q16 38.6 14 33 Z" fill="#1a1d21"/>
+  <g stroke="#f4f5f6" stroke-width="1.25" fill="none" stroke-linecap="round"><path d="M17.6 15.6 L17.6 37.6"/><path d="M20.8 15.6 L20.8 37.6"/><path d="M24 15.6 L24 37.6"/><path d="M27.2 15.6 L27.2 37.6"/><path d="M30.4 15.6 L30.4 37.6"/><path d="M14.6 20 Q24 21.4 33.4 20"/><path d="M14.6 25 Q24 26.4 33.4 25"/><path d="M14.6 30 Q24 31.4 33.4 30"/><path d="M14.6 35 Q24 36.4 33.4 35"/></g>
+  <path d="M14 15 Q24 12.6 34 15 L34 33 Q32 38.6 24 39.2 Q16 38.6 14 33 Z" fill="none" stroke="#e9ecef" stroke-width="1.4"/>
+  <ellipse cx="9.4" cy="25" rx="0.9" ry="2.2" fill="#2a2e33"/><ellipse cx="38.6" cy="25" rx="0.9" ry="2.2" fill="#2a2e33"/>
+  </g>
+</svg>

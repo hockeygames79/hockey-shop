@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Symbol „einkauf“ – erzeugt von werkzeuge/symbole_grafiken.py -->
+  <defs><linearGradient id="einkauf-tuete" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ef5350"/><stop offset="1" stop-color="#b71c1c"/></linearGradient><linearGradient id="einkauf-seite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c62828"/><stop offset="1" stop-color="#8e1616"/></linearGradient><filter id="einkauf-weich" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.1"/></filter></defs>
+  <g transform="translate(24 24) scale(1) translate(-24 -24.5)">
+  <g transform="translate(1.2 1.8)" opacity="0.35" filter="url(#einkauf-weich)"><g fill="#000"><path d="M10 17 L38 17 L40 44 L8 44 Z"/></g><g fill="none" stroke="#000" stroke-linecap="round"><path d="M17 19 Q16.6 6 24 6 Q31.4 6 31 19" stroke-width="2.2"/></g></g>
+  <g fill="#fff" stroke="#fff" stroke-width="3.6" stroke-linejoin="round"><path d="M10 17 L38 17 L40 44 L8 44 Z"/></g><path d="M17 19 Q16.6 6 24 6 Q31.4 6 31 19" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.8"/>
+  <path d="M17 19 Q16.6 6 24 6 Q31.4 6 31 19" stroke="#3b2a1a" stroke-width="2.2" fill="none"/>
+  <path d="M10 17 L38 17 L40 44 L8 44 Z" fill="url(#einkauf-tuete)"/>
+  <path d="M33 17 L38 17 L40 44 L34.6 44 Z" fill="url(#einkauf-seite)"/>
+  <path d="M10 17 L38 17 L38.3 21.4 L9.7 21.4 Z" fill="#a31515" opacity="0.75"/>
+  <rect x="13.6" y="25.4" width="16" height="12.4" rx="2.4" fill="#ffffff"/>
+  <path d="M26.8 27.4 L20.6 35.2 L16.6 35.4" stroke="#1d2733" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <ellipse cx="25.6" cy="35.2" rx="2.2" ry="1" fill="#1d2733"/>
+  </g>
+</svg>

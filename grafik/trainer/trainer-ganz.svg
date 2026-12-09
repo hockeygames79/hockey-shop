@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="192" viewBox="0 0 40 96">
+  <!-- Trainer (Schritt 3.3), ganze Figur – erzeugt von werkzeuge/trainer_grafiken.py -->
+  <defs>
+    <filter id="weich" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.3" /></filter>
+    <filter id="zart" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="0.55" /></filter>
+    <linearGradient id="haut" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2cfb0" /><stop offset="0.42" stop-color="#dcab86" /><stop offset="1" stop-color="#b8835f" /></linearGradient>
+    <linearGradient id="hautFern" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b39982" /><stop offset="0.42" stop-color="#a37f63" /><stop offset="1" stop-color="#886146" /></linearGradient>
+    <linearGradient id="haar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d2d0cb" /><stop offset="0.42" stop-color="#a09e98" /><stop offset="1" stop-color="#6a6863" /></linearGradient>
+    <linearGradient id="haarFern" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9b9a96" /><stop offset="0.42" stop-color="#767570" /><stop offset="1" stop-color="#4e4d49" /></linearGradient>
+    <linearGradient id="polo" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f56a0" /><stop offset="0.42" stop-color="#1b3a78" /><stop offset="1" stop-color="#0e2250" /></linearGradient>
+    <linearGradient id="poloFern" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#234076" /><stop offset="0.42" stop-color="#142b59" /><stop offset="1" stop-color="#0a193b" /></linearGradient>
+    <linearGradient id="hose" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a4558" /><stop offset="0.42" stop-color="#232b3a" /><stop offset="1" stop-color="#131924" /></linearGradient>
+    <linearGradient id="hoseFern" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b3341" /><stop offset="0.42" stop-color="#1a202b" /><stop offset="1" stop-color="#0e121b" /></linearGradient>
+    <linearGradient id="schuh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5c6066" /><stop offset="0.42" stop-color="#34383d" /><stop offset="1" stop-color="#1c1f22" /></linearGradient>
+    <linearGradient id="schuhFern" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#44474b" /><stop offset="0.42" stop-color="#26292d" /><stop offset="1" stop-color="#151719" /></linearGradient>
+    <radialGradient id="kopfLicht" cx="0.36" cy="0.32" r="0.75"><stop offset="0" stop-color="#f2cfb0" /><stop offset="0.55" stop-color="#dcab86" /><stop offset="1" stop-color="#b8835f" /></radialGradient>
+    <radialGradient id="haarLicht" cx="0.38" cy="0.25" r="0.8"><stop offset="0" stop-color="#d2d0cb" /><stop offset="0.5" stop-color="#a09e98" /><stop offset="1" stop-color="#6a6863" /></radialGradient>
+    <linearGradient id="rumpfTiefe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.10" /><stop offset="0.35" stop-color="#fff" stop-opacity="0" /><stop offset="1" stop-color="#000" stop-opacity="0.22" /></linearGradient>
+    <radialGradient id="kappeLicht" cx="0.36" cy="0.3" r="0.85"><stop offset="0" stop-color="#ef5350" /><stop offset="0.55" stop-color="#c62828" /><stop offset="1" stop-color="#7f1a1a" /></radialGradient>
+    <linearGradient id="schirmLicht" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ef5350" /><stop offset="0.45" stop-color="#c62828" /><stop offset="1" stop-color="#7f1a1a" /></linearGradient>
+    <linearGradient id="pfeifeLicht" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6f8" /><stop offset="0.5" stop-color="#b9c1ca" /><stop offset="1" stop-color="#7d8792" /></linearGradient>
+  </defs>
+  <ellipse cx="20" cy="90.8" rx="10.5" ry="3.1" fill="#000" opacity="0.36" filter="url(#weich)" />
+  <ellipse cx="20" cy="90.6" rx="5.78" ry="1.6" fill="#000" opacity="0.3" filter="url(#zart)" />
+  <path d="M16.3,47 L16.2,66.5 L16.4,86" fill="none" stroke="#232b3a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M18.26,47.01 L18.16,66.49 L18.36,85.98" fill="none" stroke="#131924" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" />
+  <path d="M14.34,46.99 L14.24,66.51 L14.44,86.02" fill="none" stroke="#3a4558" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" />
+  <path d="M16.3,50 L16.2,66.5 L16.4,84.5" fill="none" stroke="#131924" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" />
+  <path d="M12.9 87 C12.5 90.8 13.8 91.7 16.4 91.7 C19 91.7 20.3 90.8 19.9 87 Z" fill="#e4e6e8" />
+  <path d="M13.3 85.4 C12.7 87.8 12.8 89.6 14.1 90.6 C15.2 91.25 17.6 91.25 18.7 90.6 C20 89.6 20.1 87.8 19.5 85.4 Z" fill="url(#schuh)" />
+  <line x1="15.3" y1="86.3" x2="17.5" y2="86.3" stroke="#1c1f22" stroke-width="0.45" stroke-linecap="round" />
+  <line x1="15.3" y1="87.35" x2="17.5" y2="87.35" stroke="#1c1f22" stroke-width="0.45" stroke-linecap="round" />
+  <line x1="15.3" y1="88.4" x2="17.5" y2="88.4" stroke="#1c1f22" stroke-width="0.45" stroke-linecap="round" />
+  <path d="M14.2 89.9 Q16.4 89 18.6 89.9" fill="none" stroke="#1c1f22" stroke-width="0.4" opacity="0.8" />
+  <path d="M19 86.8 L19.7 89.4" stroke="#e4e6e8" stroke-width="0.7" stroke-linecap="round" />
+  <path d="M23.7,47 L23.8,66.5 L23.6,86" fill="none" stroke="#232b3a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M25.66,46.99 L25.76,66.51 L25.56,86.02" fill="none" stroke="#131924" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" />
+  <path d="M21.74,47.01 L21.84,66.49 L21.64,85.98" fill="none" stroke="#3a4558" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" />
+  <path d="M23.7,50 L23.8,66.5 L23.6,84.5" fill="none" stroke="#131924" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" />
+  <path d="M20.1 87 C19.7 90.8 21 91.7 23.6 91.7 C26.2 91.7 27.5 90.8 27.1 87 Z" fill="#e4e6e8" />
+  <path d="M20.5 85.4 C19.9 87.8 20 89.6 21.3 90.6 C22.4 91.25 24.8 91.25 25.9 90.6 C27.2 89.6 27.3 87.8 26.7 85.4 Z" fill="url(#schuh)" />
+  <line x1="22.5" y1="86.3" x2="24.7" y2="86.3" stroke="#1c1f22" stroke-width="0.45" stroke-linecap="round" />
+  <line x1="22.5" y1="87.35" x2="24.7" y2="87.35" stroke="#1c1f22" stroke-width="0.45" stroke-linecap="round" />
+  <line x1="22.5" y1="88.4" x2="24.7" y2="88.4" stroke="#1c1f22" stroke-width="0.45" stroke-linecap="round" />
+  <path d="M21.4 89.9 Q23.6 89 25.8 89.9" fill="none" stroke="#1c1f22" stroke-width="0.4" opacity="0.8" />
+  <path d="M26.2 86.8 L26.9 89.4" stroke="#e4e6e8" stroke-width="0.7" stroke-linecap="round" />
+  <rect x="12.8" y="54.8" width="14.4" height="2.6" rx="1.2" fill="#000" opacity="0.3" filter="url(#zart)" />
+  <path d="M12.19 55.4 L11.97 36 C11.44 30 10.37 26 9.41 23.6 C9.73 21.4 11.97 20.4 15.08 19.9 L17.43 19.4 C18.39 20.7 21.61 20.7 22.57 19.4 L24.92 19.9 C28.02 20.4 30.27 21.4 30.59 23.6 C29.63 26 28.56 30 28.02 36 L27.81 55.4 C23.21 56.3 16.79 56.3 12.19 55.4 Z" fill="url(#polo)" />
+  <path d="M12.19 55.4 L11.97 36 C11.44 30 10.37 26 9.41 23.6 C9.73 21.4 11.97 20.4 15.08 19.9 L17.43 19.4 C18.39 20.7 21.61 20.7 22.57 19.4 L24.92 19.9 C28.02 20.4 30.27 21.4 30.59 23.6 C29.63 26 28.56 30 28.02 36 L27.81 55.4 C23.21 56.3 16.79 56.3 12.19 55.4 Z" fill="url(#rumpfTiefe)" />
+  <path d="M12.3 27 Q14.01 29 15.08 28" fill="none" stroke="#0e2250" stroke-width="0.5" opacity="0.6" />
+  <path d="M12.72 45 Q15.18 46.5 17.22 46" fill="none" stroke="#0e2250" stroke-width="0.45" opacity="0.45" />
+  <path d="M27.7 27 Q25.99 29 24.92 28" fill="none" stroke="#0e2250" stroke-width="0.5" opacity="0.6" />
+  <path d="M27.28 45 Q24.82 46.5 22.78 46" fill="none" stroke="#0e2250" stroke-width="0.45" opacity="0.45" />
+  <path d="M12.19 54.9 C17 55.8 23 55.8 27.81 54.9" fill="none" stroke="#0e2250" stroke-width="0.5" opacity="0.7" />
+  <path d="M9.62 23.4 C9.94 21.4 11.97 20.4 15.08 19.9 L24.92 19.9 C28.02 20.4 30.06 21.4 30.38 23.4 L29.63 26.6 Q20 28.4 10.37 26.6 Z" fill="#ffffff" />
+  <path d="M9.62 23.4 C9.94 21.4 11.97 20.4 15.08 19.9 L24.92 19.9 C28.02 20.4 30.06 21.4 30.38 23.4 L29.63 26.6 Q20 28.4 10.37 26.6 Z" fill="url(#rumpfTiefe)" />
+  <path d="M10.37 26.6 Q20 28.4 29.63 26.6" fill="none" stroke="#d32f2f" stroke-width="0.8" />
+  <path d="M16.4 17.4 L23.6 17.4 L24.2 20.6 Q20 21.6 15.8 20.6 Z" fill="#ffffff" stroke="#0e2250" stroke-width="0.4" />
+  <path d="M20,20.8 L20,56" fill="none" stroke="#0e2250" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+  <path d="M20.35,20.8 L20.35,56" fill="none" stroke="#2f56a0" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" />
+  <rect x="19.45" y="22" width="1.1" height="2.2" rx="0.4" fill="#c9ced3" />
+  <circle cx="24.2" cy="31.2" r="2.1" fill="#ffffff" stroke="#d32f2f" stroke-width="0.6" />
+  <path d="M23.2 31.6 L24.2 29.9 L25.2 31.6 Z" fill="#d32f2f" />
+  <path d="M16.36,44.5 L14.22,48.5" fill="none" stroke="#0e2250" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M23.64,44.5 L25.78,48.5" fill="none" stroke="#0e2250" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M17.4 18.4 Q17.3 25.5 18.85 30" fill="none" stroke="#d32f2f" stroke-width="0.55" />
+  <path d="M22.6 18.4 Q21.9 25.5 19.35 30" fill="none" stroke="#d32f2f" stroke-width="0.55" />
+  <ellipse cx="19.1" cy="31.7" rx="1.55" ry="1.35" fill="url(#pfeifeLicht)" stroke="#5c6670" stroke-width="0.25" />
+  <rect x="19.9" y="30.5" width="1.9" height="1.1" rx="0.35" fill="url(#pfeifeLicht)" stroke="#5c6670" stroke-width="0.25" />
+  <rect x="18.7" y="30.75" width="1.0" height="0.45" rx="0.2" fill="#3b434c" />
+  <circle cx="19.1" cy="30.3" r="0.45" fill="none" stroke="#9aa3ad" stroke-width="0.3" />
+  <g transform="rotate(-7 14 38)">
+  <rect x="8.6" y="30.4" width="10.8" height="14.6" rx="0.9" fill="#000" opacity="0.25" />
+  <rect x="9" y="30" width="10.4" height="14.2" rx="0.9" fill="#b98754" stroke="#7a5631" stroke-width="0.35" />
+  <rect x="9.8" y="31.6" width="8.8" height="12.6" rx="0.3" fill="#fbfbf8" />
+  <rect x="10.7" y="34.6" width="4.8" height="0.45" fill="#8a96a3" />
+  <rect x="10.7" y="36.35" width="3.6" height="0.45" fill="#8a96a3" />
+  <rect x="10.7" y="38.1" width="4.8" height="0.45" fill="#8a96a3" />
+  <rect x="10.7" y="39.85" width="3.6" height="0.45" fill="#8a96a3" />
+  <rect x="10.7" y="41.6" width="4.8" height="0.45" fill="#8a96a3" />
+  <circle cx="16.7" cy="35.2" r="0.75" fill="none" stroke="#1a3f8c" stroke-width="0.35" />
+  <path d="M16 37.6 l1.3 1.3 m0 -1.3 l-1.3 1.3" stroke="#d32f2f" stroke-width="0.35" />
+  <rect x="11.8" y="29.3" width="4.8" height="2.4" rx="0.6" fill="url(#pfeifeLicht)" stroke="#5c6670" stroke-width="0.3" />
+  </g>
+  <path d="M11.12,22.6 L9.19,36 L15.1,41" fill="none" stroke="#1b3a78" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M12.48,22.8 L10.48,35.51 L15.99,39.95" fill="none" stroke="#0e2250" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" />
+  <path d="M9.76,22.4 L7.91,36.49 L14.21,42.05" fill="none" stroke="#2f56a0" stroke-width="0.98" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" />
+  <path d="M9.66,22.39 L7.82,36.52 L14.15,42.12" fill="none" stroke="#ffffff" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" />
+  <path d="M12.98,42.42 L16.15,38.68" fill="none" stroke="#0e2250" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <ellipse cx="17.08" cy="42.68" rx="1.65" ry="2.75" fill="#dcab86" transform="rotate(-49.75 17.08 42.68)" />
+  <ellipse cx="17.58" cy="43.08" rx="0.9" ry="2.1" fill="#b8835f" opacity="0.55" transform="rotate(-49.75 17.08 42.68)" />
+  <path d="M14.4 19.6 Q8.42 19.8 8.22 23.2 L7.44,27.82 L13.18,28.64 L12.9 27.4 Z" fill="#1b3a78" />
+  <path d="M14.4 19.6 Q8.42 19.8 8.22 23.2 L7.44,27.82 L13.18,28.64 L12.9 27.4 Z" fill="url(#rumpfTiefe)" />
+  <path d="M8.33,27.94 L9.54,22.37" fill="none" stroke="#2f56a0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+  <path d="M12.49,28.54 L12.7,22.83" fill="none" stroke="#0e2250" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+  <path d="M7.44,27.82 L13.18,28.64" fill="none" stroke="#0e2250" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M28.88,22.6 L30.16,36.8 L29.84,48.8" fill="none" stroke="#1b3a78" stroke-width="4.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M30.25,22.48 L31.54,36.76 L31.22,48.84" fill="none" stroke="#0e2250" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round" opacity="0.6" />
+  <path d="M27.51,22.72 L28.79,36.84 L28.47,48.76" fill="none" stroke="#2f56a0" stroke-width="0.98" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" />
+  <path d="M30.35,22.47 L31.63,36.75 L31.31,48.84" fill="none" stroke="#ffffff" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" />
+  <path d="M27.41,48.03 L32.31,48.17" fill="none" stroke="#0e2250" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <ellipse cx="29.77" cy="51.4" rx="1.65" ry="2.75" fill="#dcab86" transform="rotate(1.53 29.77 51.4)" />
+  <ellipse cx="30.27" cy="51.8" rx="0.9" ry="2.1" fill="#b8835f" opacity="0.55" transform="rotate(1.53 29.77 51.4)" />
+  <path d="M25.6 19.6 Q31.58 19.8 31.78 23.2 L32.31,28.3 L26.53,28.83 L27.1 27.4 Z" fill="#1b3a78" />
+  <path d="M25.6 19.6 Q31.58 19.8 31.78 23.2 L32.31,28.3 L26.53,28.83 L27.1 27.4 Z" fill="url(#rumpfTiefe)" />
+  <path d="M31.41,28.38 L30.47,22.46" fill="none" stroke="#2f56a0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+  <path d="M27.23,28.76 L27.29,22.74" fill="none" stroke="#0e2250" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" />
+  <path d="M32.31,28.3 L26.53,28.83" fill="none" stroke="#0e2250" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <rect x="18.1" y="15.6" width="3.8" height="5" rx="1.2" fill="url(#haut)" />
+  <ellipse cx="20" cy="17.2" rx="2.4" ry="1.0" fill="#000" opacity="0.28" filter="url(#zart)" />
+  <ellipse cx="15.55" cy="11.6" rx="0.95" ry="1.5" fill="#dcab86" />
+  <ellipse cx="24.45" cy="11.6" rx="0.95" ry="1.5" fill="#b8835f" />
+  <ellipse cx="20" cy="11.2" rx="4.5" ry="5.6" fill="url(#kopfLicht)" />
+  <path d="M23.6 12.2 Q23.2 15.8 20 16.7" fill="none" stroke="#b8835f" stroke-width="0.8" opacity="0.35" />
+  <path d="M15.7 12.2 C15.8 16 17.8 17.4 20 17.4 C22.2 17.4 24.2 16 24.3 12.2 C23.2 13.8 21.8 13.9 20 13.9 C18.2 13.9 16.8 13.8 15.7 12.2 Z" fill="url(#haarLicht)" opacity="0.88" />
+  <path d="M19.15 9.75 Q18.3 9.25 17.4 9.7" fill="none" stroke="#6a6863" stroke-width="0.5" stroke-linecap="round" opacity="0.8" />
+  <ellipse cx="18.25" cy="11.1" rx="0.62" ry="0.42" fill="#2a221d" />
+  <path d="M20.85 9.75 Q21.7 9.25 22.6 9.7" fill="none" stroke="#6a6863" stroke-width="0.5" stroke-linecap="round" opacity="0.8" />
+  <ellipse cx="21.75" cy="11.1" rx="0.62" ry="0.42" fill="#2a221d" />
+  <path d="M20.15 11.4 L20.55 13.3 L19.65 13.6" fill="none" stroke="#b8835f" stroke-width="0.5" stroke-linejoin="round" opacity="0.8" />
+  <path d="M18.9 14.75 Q20 15.15 21.1 14.75" fill="none" stroke="#a8665a" stroke-width="0.6" stroke-linecap="round" />
+  <path d="M15.1 8.8 Q15 11.6 15.5 11.4 L16.3 9 Z" fill="url(#haarLicht)" />
+  <path d="M24.9 8.8 Q25 11.6 24.5 11.4 L23.7 9 Z" fill="url(#haarLicht)" />
+  <path d="M14.95 9.3 C14.6 5.6 17 3.8 20 3.8 C23 3.8 25.4 5.6 25.05 9.3 Q20 8.4 14.95 9.3 Z" fill="url(#kappeLicht)" />
+  <path d="M20 4 Q17.24 5.8 16.52 8.8" fill="none" stroke="#7f1a1a" stroke-width="0.35" opacity="0.65" />
+  <path d="M20 4 Q22.76 5.8 23.48 8.8" fill="none" stroke="#7f1a1a" stroke-width="0.35" opacity="0.65" />
+  <ellipse cx="20" cy="3.85" rx="0.95" ry="0.5" fill="#ffffff" />
+  <path d="M16.9 5.2 Q18.8 4.1 21 4.4" fill="none" stroke="#ffffff" stroke-width="0.6" opacity="0.28" />
+  <path d="M15.4 9.5 Q20 12.6 24.6 9.5" fill="none" stroke="#000" stroke-width="1.3" opacity="0.22" />
+  <path d="M14 9.2 Q20 12.7 26 9.2 Q20 7.3 14 9.2 Z" fill="url(#schirmLicht)" stroke="#7f1a1a" stroke-width="0.3" />
+  <path d="M14.4 9.4 Q20 12.35 25.6 9.4" fill="none" stroke="#ffffff" stroke-width="0.35" opacity="0.8" />
+</svg>

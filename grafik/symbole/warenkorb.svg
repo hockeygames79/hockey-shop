@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Symbol „warenkorb“ – erzeugt von werkzeuge/symbole_grafiken.py -->
+  <defs><linearGradient id="warenkorb-korb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef2f5"/><stop offset="1" stop-color="#a9b6c1"/></linearGradient><linearGradient id="warenkorb-kvorn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9965b"/><stop offset="1" stop-color="#a97640"/></linearGradient><linearGradient id="warenkorb-koben" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3bb85"/><stop offset="1" stop-color="#d3a56c"/></linearGradient><filter id="warenkorb-weich" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.22"/></filter></defs>
+  <g transform="translate(24 24) scale(0.9) translate(-23.15 -23.45)">
+  <g transform="translate(1.33 2)" opacity="0.35" filter="url(#warenkorb-weich)"><g fill="#000"><path d="M10 12 L44 12 L39 31 L14.6 31 Z"/><path d="M18 9.6 L22 5.6 L36 5.6 L36 24 L32 28 L18 28 Z"/><path d="M15.2 40 A2.8 2.8 0 1 0 20.8 40 A2.8 2.8 0 1 0 15.2 40 Z"/><path d="M33.6 40 A2.8 2.8 0 1 0 39.2 40 A2.8 2.8 0 1 0 33.6 40 Z"/></g><g fill="none" stroke="#000" stroke-linecap="round"><path d="M10 12 L44 12 L39 31 L14.6 31 Z" stroke-width="1.6"/><path d="M10 12 L6.4 5.6" stroke-width="1.8"/><path d="M3 5.6 L8.6 5.6" stroke-width="3"/><path d="M14.6 31 L15.6 36.4 L40 36.4" stroke-width="1.8"/></g></g>
+  <g fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round"><path d="M10 12 L44 12 L39 31 L14.6 31 Z"/><path d="M18 9.6 L22 5.6 L36 5.6 L36 24 L32 28 L18 28 Z"/><path d="M15.2 40 A2.8 2.8 0 1 0 20.8 40 A2.8 2.8 0 1 0 15.2 40 Z"/><path d="M33.6 40 A2.8 2.8 0 1 0 39.2 40 A2.8 2.8 0 1 0 33.6 40 Z"/></g><path d="M10 12 L44 12 L39 31 L14.6 31 Z" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.6"/><path d="M10 12 L6.4 5.6" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.8"/><path d="M3 5.6 L8.6 5.6" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/><path d="M14.6 31 L15.6 36.4 L40 36.4" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.8"/>
+  <path d="M10 12 L6.4 5.6" stroke="#5f6b75" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M3 5.6 L8.6 5.6" stroke="#e53935" stroke-width="3" stroke-linecap="round"/>
+  <path d="M18 9.6 L32 9.6 L32 28 L18 28 Z" fill="url(#warenkorb-kvorn)"/>
+  <path d="M18 9.6 L32 9.6 L36 5.6 L22 5.6 Z" fill="url(#warenkorb-koben)"/>
+  <path d="M32 9.6 L36 5.6 L36 24 L32 28 Z" fill="#93622f"/>
+  <path d="M23.4 9.6 L26.6 9.6 L30.6 5.6 L27.4 5.6 Z" fill="#efd7a8"/>
+  <path d="M10 12 L44 12 L39 31 L14.6 31 Z" fill="url(#warenkorb-korb)" fill-opacity="0.55"/>
+  <g stroke="#7d8a95" stroke-width="0.8"><path d="M16.8 12 L19.48 31"/><path d="M23.6 12 L24.36 31"/><path d="M30.4 12 L29.24 31"/><path d="M37.2 12 L34.12 31"/><path d="M11.53 18.33 L42.33 18.33"/><path d="M13.07 24.67 L40.67 24.67"/></g>
+  <path d="M10 12 L44 12 L39 31 L14.6 31 Z" fill="none" stroke="#5f6b75" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M14.6 31 L15.6 36.4 L40 36.4" stroke="#5f6b75" stroke-width="1.8" fill="none" stroke-linejoin="round"/>
+  <path d="M15.2 40 A2.8 2.8 0 1 0 20.8 40 A2.8 2.8 0 1 0 15.2 40 Z" fill="#1b1d20"/><path d="M33.6 40 A2.8 2.8 0 1 0 39.2 40 A2.8 2.8 0 1 0 33.6 40 Z" fill="#1b1d20"/>
+  <circle cx="18" cy="40" r="0.9" fill="#9aa3ab"/><circle cx="36.4" cy="40" r="0.9" fill="#9aa3ab"/>
+  </g>
+</svg>

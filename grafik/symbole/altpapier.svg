@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Symbol „altpapier“ – erzeugt von werkzeuge/symbole_grafiken.py -->
+  <defs><linearGradient id="altpapier-tonne" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3d86d6"/><stop offset="1" stop-color="#164a8a"/></linearGradient><linearGradient id="altpapier-deckel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a80cf"/><stop offset="1" stop-color="#0f3566"/></linearGradient><filter id="altpapier-weich" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.12"/></filter></defs>
+  <g transform="translate(24 24) scale(0.98) translate(-24 -25.5)">
+  <g transform="translate(1.22 1.84)" opacity="0.35" filter="url(#altpapier-weich)"><g fill="#000"><path d="M10 15 L38 15 L36 41.4 L12 41.4 Z"/><path d="M7.4 11 Q7.4 9.2 9.2 9.2 L38.8 9.2 Q40.6 9.2 40.6 11 L40.6 15.8 L7.4 15.8 Z"/><path d="M11.4 42.4 A3 3 0 1 0 17.4 42.4 A3 3 0 1 0 11.4 42.4 Z"/><path d="M30.6 42.4 A3 3 0 1 0 36.6 42.4 A3 3 0 1 0 30.6 42.4 Z"/></g><g fill="none" stroke="#000" stroke-linecap="round"><path d="M18 9.2 L18 6.6 L30 6.6 L30 9.2" stroke-width="2"/></g></g>
+  <g fill="#fff" stroke="#fff" stroke-width="3.67" stroke-linejoin="round"><path d="M10 15 L38 15 L36 41.4 L12 41.4 Z"/><path d="M7.4 11 Q7.4 9.2 9.2 9.2 L38.8 9.2 Q40.6 9.2 40.6 11 L40.6 15.8 L7.4 15.8 Z"/><path d="M11.4 42.4 A3 3 0 1 0 17.4 42.4 A3 3 0 1 0 11.4 42.4 Z"/><path d="M30.6 42.4 A3 3 0 1 0 36.6 42.4 A3 3 0 1 0 30.6 42.4 Z"/></g><path d="M18 9.2 L18 6.6 L30 6.6 L30 9.2" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.67"/>
+  <path d="M18 9.2 L18 6.6 L30 6.6 L30 9.2" stroke="#0f3566" stroke-width="2" fill="none" stroke-linejoin="round"/>
+  <path d="M11.4 42.4 A3 3 0 1 0 17.4 42.4 A3 3 0 1 0 11.4 42.4 Z" fill="#1b1d20"/><path d="M30.6 42.4 A3 3 0 1 0 36.6 42.4 A3 3 0 1 0 30.6 42.4 Z" fill="#1b1d20"/>
+  <path d="M10 15 L38 15 L36 41.4 L12 41.4 Z" fill="url(#altpapier-tonne)"/>
+  <path d="M15 18 L16 38.6 M33 18 L32 38.6" stroke="#0f3566" stroke-width="0.8" opacity="0.6"/>
+  <path d="M7.4 11 Q7.4 9.2 9.2 9.2 L38.8 9.2 Q40.6 9.2 40.6 11 L40.6 15.8 L7.4 15.8 Z" fill="url(#altpapier-deckel)"/>
+  <path d="M8.6 10.6 L39.4 10.6" stroke="#ffffff" stroke-width="0.8" opacity="0.35"/>
+  <path d="M25.03 23.18 L28.23 28.73" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M29.77 31.39 L25.98 30.03 L30.48 27.43 Z" fill="#ffffff"/><path d="M28.36 32.5 L21.95 32.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M18.87 32.5 L21.95 29.9 L21.95 35.1 Z" fill="#ffffff"/><path d="M18.62 30.72 L21.82 25.17" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M23.36 22.51 L24.07 26.47 L19.57 23.87 Z" fill="#ffffff"/>
+  </g>
+</svg>

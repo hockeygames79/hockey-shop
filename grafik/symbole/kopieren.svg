@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Symbol „kopieren“ – erzeugt von werkzeuge/symbole_grafiken.py -->
+  <defs><linearGradient id="kopieren-brett" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c99a66"/><stop offset="1" stop-color="#8a5a2e"/></linearGradient><linearGradient id="kopieren-klemme" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f3f5"/><stop offset="1" stop-color="#8c949b"/></linearGradient><filter id="kopieren-weich" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.25"/></filter></defs>
+  <g transform="translate(24 24) scale(0.88) translate(-24 -22.8)">
+  <g transform="translate(1.37 2.05)" opacity="0.35" filter="url(#kopieren-weich)"><g fill="#000"><path d="M10.6 6 L37.4 6 Q40 6 40 8.6 L40 42.4 Q40 45 37.4 45 L10.6 45 Q8 45 8 42.4 L8 8.6 Q8 6 10.6 6 Z"/><path d="M17.2 3.4 L30.8 3.4 Q32 3.4 32 4.6 L32 11.2 Q32 12.4 30.8 12.4 L17.2 12.4 Q16 12.4 16 11.2 L16 4.6 Q16 3.4 17.2 3.4 Z"/><path d="M21.6 0.6 L26.4 0.6 Q28 0.6 28 2.2 L28 3.2 Q28 4.8 26.4 4.8 L21.6 4.8 Q20 4.8 20 3.2 L20 2.2 Q20 0.6 21.6 0.6 Z"/></g><g fill="none" stroke="#000" stroke-linecap="round"></g></g>
+  <g fill="#fff" stroke="#fff" stroke-width="4.1" stroke-linejoin="round"><path d="M10.6 6 L37.4 6 Q40 6 40 8.6 L40 42.4 Q40 45 37.4 45 L10.6 45 Q8 45 8 42.4 L8 8.6 Q8 6 10.6 6 Z"/><path d="M17.2 3.4 L30.8 3.4 Q32 3.4 32 4.6 L32 11.2 Q32 12.4 30.8 12.4 L17.2 12.4 Q16 12.4 16 11.2 L16 4.6 Q16 3.4 17.2 3.4 Z"/><path d="M21.6 0.6 L26.4 0.6 Q28 0.6 28 2.2 L28 3.2 Q28 4.8 26.4 4.8 L21.6 4.8 Q20 4.8 20 3.2 L20 2.2 Q20 0.6 21.6 0.6 Z"/></g>
+  <path d="M10.6 6 L37.4 6 Q40 6 40 8.6 L40 42.4 Q40 45 37.4 45 L10.6 45 Q8 45 8 42.4 L8 8.6 Q8 6 10.6 6 Z" fill="url(#kopieren-brett)"/>
+  <rect x="11.6" y="10.4" width="24.8" height="31.6" rx="0.6" fill="#fdfdfb"/>
+  <g stroke="#b0b8c0" stroke-width="1" stroke-linecap="round"><path d="M15 18 L33 18"/><path d="M15 22.4 L33 22.4"/><path d="M15 26.8 L33 26.8"/><path d="M15 31.2 L33 31.2"/><path d="M15 35.6 L26 35.6"/></g>
+  <path d="M21.6 0.6 L26.4 0.6 Q28 0.6 28 2.2 L28 3.2 Q28 4.8 26.4 4.8 L21.6 4.8 Q20 4.8 20 3.2 L20 2.2 Q20 0.6 21.6 0.6 Z" fill="url(#kopieren-klemme)" stroke="#6b737b" stroke-width="0.5"/>
+  <circle cx="24" cy="2.6" r="0.9" fill="#6b737b"/>
+  <path d="M17.2 3.4 L30.8 3.4 Q32 3.4 32 4.6 L32 11.2 Q32 12.4 30.8 12.4 L17.2 12.4 Q16 12.4 16 11.2 L16 4.6 Q16 3.4 17.2 3.4 Z" fill="url(#kopieren-klemme)" stroke="#6b737b" stroke-width="0.5"/>
+  <path d="M18 5.6 L30 5.6" stroke="#ffffff" stroke-width="0.8" opacity="0.7"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Symbol „sackkarre“ – erzeugt von werkzeuge/symbole_grafiken.py -->
+  <defs><linearGradient gradientUnits="userSpaceOnUse" id="sackkarre-rahmen" x1="12" y1="0" x2="32" y2="0"><stop offset="0" stop-color="#f29a86"/><stop offset="0.4" stop-color="#e0453a"/><stop offset="1" stop-color="#8e2015"/></linearGradient><radialGradient id="sackkarre-reifen" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#4a4f55"/><stop offset="0.7" stop-color="#1b1d20"/><stop offset="1" stop-color="#0c0d0f"/></radialGradient><linearGradient id="sackkarre-blech" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e7ea"/><stop offset="1" stop-color="#8c949b"/></linearGradient><filter id="sackkarre-weich" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.24"/></filter></defs>
+  <g transform="translate(24 24) scale(0.89) translate(-23.3 -22.65)">
+  <g transform="translate(1.35 2.03)" opacity="0.35" filter="url(#sackkarre-weich)"><g fill="#000"><path d="M31.89 40.46 L29.29 5.26 C29.11 2.73 25.32 3.01 25.51 5.54 L28.11 40.74 C28.29 43.27 32.08 42.99 31.89 40.46 Z"/><path d="M22.59 42.22 L19.59 6.22 C19.35 3.29 14.96 3.66 15.21 6.58 L18.21 42.58 C18.45 45.51 22.84 45.14 22.59 42.22 Z"/><path d="M16.4 40 L38.8 40 Q40.4 40 40.4 41.6 L40.4 42.8 Q40.4 44.6 38.6 44.6 L16.4 44.6 Z"/><path d="M6.2 37.6 A6.8 6.8 0 1 0 19.8 37.6 A6.8 6.8 0 1 0 6.2 37.6 Z"/></g><g fill="none" stroke="#000" stroke-linecap="round"><path d="M17.4 6.4 Q16.8 2.2 20.6 2.4 L25 3.2 Q27.4 3.6 27.4 5.4" stroke-width="3.4"/></g></g>
+  <g fill="#fff" stroke="#fff" stroke-width="4.05" stroke-linejoin="round"><path d="M31.89 40.46 L29.29 5.26 C29.11 2.73 25.32 3.01 25.51 5.54 L28.11 40.74 C28.29 43.27 32.08 42.99 31.89 40.46 Z"/><path d="M22.59 42.22 L19.59 6.22 C19.35 3.29 14.96 3.66 15.21 6.58 L18.21 42.58 C18.45 45.51 22.84 45.14 22.59 42.22 Z"/><path d="M16.4 40 L38.8 40 Q40.4 40 40.4 41.6 L40.4 42.8 Q40.4 44.6 38.6 44.6 L16.4 44.6 Z"/><path d="M6.2 37.6 A6.8 6.8 0 1 0 19.8 37.6 A6.8 6.8 0 1 0 6.2 37.6 Z"/></g><path d="M17.4 6.4 Q16.8 2.2 20.6 2.4 L25 3.2 Q27.4 3.6 27.4 5.4" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="7.45"/>
+  <path d="M31.89 40.46 L29.29 5.26 C29.11 2.73 25.32 3.01 25.51 5.54 L28.11 40.74 C28.29 43.27 32.08 42.99 31.89 40.46 Z" fill="#a3291e"/>
+  <g stroke="#c4372b" stroke-width="1.8" stroke-linecap="round"><path d="M18.03 14 L27.98 13.2"/><path d="M18.78 23 L28.64 22.2"/><path d="M19.53 32 L29.31 31.2"/></g>
+  <path d="M17.4 6.4 Q16.8 2.2 20.6 2.4 L25 3.2 Q27.4 3.6 27.4 5.4" stroke="#1b1d20" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22.59 42.22 L19.59 6.22 C19.35 3.29 14.96 3.66 15.21 6.58 L18.21 42.58 C18.45 45.51 22.84 45.14 22.59 42.22 Z" fill="url(#sackkarre-rahmen)"/>
+  <path d="M16.4 40 L38.8 40 Q40.4 40 40.4 41.6 L40.4 42.8 Q40.4 44.6 38.6 44.6 L16.4 44.6 Z" fill="url(#sackkarre-blech)"/>
+  <g stroke="#6f777e" stroke-width="0.6"><path d="M19 41.2 l1.2 1.6"/><path d="M22 41.2 l1.2 1.6"/><path d="M25 41.2 l1.2 1.6"/><path d="M28 41.2 l1.2 1.6"/><path d="M31 41.2 l1.2 1.6"/><path d="M34 41.2 l1.2 1.6"/><path d="M37 41.2 l1.2 1.6"/></g>
+  <path d="M13 37.6 L19.6 36" stroke="#8e2015" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M6.2 37.6 A6.8 6.8 0 1 0 19.8 37.6 A6.8 6.8 0 1 0 6.2 37.6 Z" fill="url(#sackkarre-reifen)"/>
+  <circle cx="13" cy="37.6" r="3.2" fill="#c7ccd1"/>
+  <circle cx="13" cy="37.6" r="1.2" fill="#5d646b"/>
+  <path d="M8.2 34.6 Q9.6 31.8 12.8 31.4" stroke="#ffffff" stroke-width="0.7" opacity="0.35" fill="none"/>
+  </g>
+</svg>

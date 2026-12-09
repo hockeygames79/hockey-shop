@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Symbol „karton“ – erzeugt von werkzeuge/symbole_grafiken.py -->
+  <defs><linearGradient id="karton-vorn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9965b"/><stop offset="1" stop-color="#a97640"/></linearGradient><linearGradient id="karton-oben" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3bb85"/><stop offset="1" stop-color="#d3a56c"/></linearGradient><linearGradient id="karton-seite" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a06b36"/><stop offset="1" stop-color="#86582b"/></linearGradient><filter id="karton-weich" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="0.96"/></filter></defs>
+  <g transform="translate(24 24) scale(1.15) translate(-24 -26)">
+  <g transform="translate(1.05 1.57)" opacity="0.35" filter="url(#karton-weich)"><g fill="#000"><path d="M7 18 L33 18 L33 42 L7 42 Z"/><path d="M7 18 L33 18 L41 10 L15 10 Z"/><path d="M33 18 L41 10 L41 34 L33 42 Z"/></g><g fill="none" stroke="#000" stroke-linecap="round"></g></g>
+  <g fill="#fff" stroke="#fff" stroke-width="3.14" stroke-linejoin="round"><path d="M7 18 L33 18 L33 42 L7 42 Z"/><path d="M7 18 L33 18 L41 10 L15 10 Z"/><path d="M33 18 L41 10 L41 34 L33 42 Z"/></g>
+  <path d="M7 18 L33 18 L33 42 L7 42 Z" fill="url(#karton-vorn)"/>
+  <path d="M7 18 L33 18 L41 10 L15 10 Z" fill="url(#karton-oben)"/>
+  <path d="M33 18 L41 10 L41 34 L33 42 Z" fill="url(#karton-seite)"/>
+  <path d="M18 18 L22 18 L30 10 L26 10 Z" fill="#efd7a8" opacity="0.9"/>
+  <path d="M18 18 L22 18 L22 24 L18 24 Z" fill="#e9cd98" opacity="0.9"/>
+  <rect x="23.2" y="29" width="7.6" height="9.4" rx="0.8" fill="#ffffff"/>
+  <path d="M24.6 32 L29.4 32 M24.6 34.2 L29.4 34.2 M24.6 36.4 L27.8 36.4" stroke="#9aa2aa" stroke-width="0.6"/>
+  <path d="M7 18 L33 18 L41 10 M33 18 L33 42" stroke="#7d5227" stroke-width="0.6" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Symbol „geduld“ – erzeugt von werkzeuge/symbole_grafiken.py -->
+  <defs><linearGradient id="geduld-holz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b07c4c"/><stop offset="1" stop-color="#6b4426"/></linearGradient><linearGradient id="geduld-sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd180"/><stop offset="1" stop-color="#f57c00"/></linearGradient><filter id="geduld-weich" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.18"/></filter></defs>
+  <g transform="translate(24 24) scale(0.93) translate(-24 -24)">
+  <g transform="translate(1.29 1.94)" opacity="0.35" filter="url(#geduld-weich)"><g fill="#000"><path d="M10 3 L38 3 Q40 3 40 5 L40 6.4 Q40 8.4 38 8.4 L10 8.4 Q8 8.4 8 6.4 L8 5 Q8 3 10 3 Z"/><path d="M10 39.6 L38 39.6 Q40 39.6 40 41.6 L40 43 Q40 45 38 45 L10 45 Q8 45 8 43 L8 41.6 Q8 39.6 10 39.6 Z"/><path d="M14 8 L34 8 Q34 18 25.6 24 Q34 30 34 40 L14 40 Q14 30 22.4 24 Q14 18 14 8 Z"/><path d="M9.6 8 L12.2 8 L12.2 40 L9.6 40 Z"/><path d="M35.8 8 L38.4 8 L38.4 40 L35.8 40 Z"/></g><g fill="none" stroke="#000" stroke-linecap="round"></g></g>
+  <g fill="#fff" stroke="#fff" stroke-width="3.88" stroke-linejoin="round"><path d="M10 3 L38 3 Q40 3 40 5 L40 6.4 Q40 8.4 38 8.4 L10 8.4 Q8 8.4 8 6.4 L8 5 Q8 3 10 3 Z"/><path d="M10 39.6 L38 39.6 Q40 39.6 40 41.6 L40 43 Q40 45 38 45 L10 45 Q8 45 8 43 L8 41.6 Q8 39.6 10 39.6 Z"/><path d="M14 8 L34 8 Q34 18 25.6 24 Q34 30 34 40 L14 40 Q14 30 22.4 24 Q14 18 14 8 Z"/><path d="M9.6 8 L12.2 8 L12.2 40 L9.6 40 Z"/><path d="M35.8 8 L38.4 8 L38.4 40 L35.8 40 Z"/></g>
+  <path d="M14 8 L34 8 Q34 18 25.6 24 Q34 30 34 40 L14 40 Q14 30 22.4 24 Q14 18 14 8 Z" fill="#e3f2fd" fill-opacity="0.8" stroke="#90a4ae" stroke-width="0.8"/>
+  <path d="M16.8 13 L31.2 13 Q30 18.4 24 22.8 Q18 18.4 16.8 13 Z" fill="url(#geduld-sand)"/>
+  <path d="M24 22.6 L24 37" stroke="#f57c00" stroke-width="0.9"/>
+  <path d="M15.6 39.6 Q17 32.4 24 31.4 Q31 32.4 32.4 39.6 Z" fill="url(#geduld-sand)"/>
+  <path d="M16.4 10.4 Q17 17 21.4 21" stroke="#ffffff" stroke-width="1" opacity="0.7" fill="none"/>
+  <path d="M9.6 8 L12.2 8 L12.2 40 L9.6 40 Z" fill="url(#geduld-holz)"/><path d="M35.8 8 L38.4 8 L38.4 40 L35.8 40 Z" fill="url(#geduld-holz)"/>
+  <path d="M10 3 L38 3 Q40 3 40 5 L40 6.4 Q40 8.4 38 8.4 L10 8.4 Q8 8.4 8 6.4 L8 5 Q8 3 10 3 Z" fill="url(#geduld-holz)"/>
+  <path d="M10 39.6 L38 39.6 Q40 39.6 40 41.6 L40 43 Q40 45 38 45 L10 45 Q8 45 8 43 L8 41.6 Q8 39.6 10 39.6 Z" fill="url(#geduld-holz)"/>
+  <path d="M10 4.6 L38 4.6 M10 41.2 L38 41.2" stroke="#ffffff" stroke-width="0.7" opacity="0.3"/>
+  </g>
+</svg>

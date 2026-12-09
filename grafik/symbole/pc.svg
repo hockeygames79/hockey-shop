@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Symbol „pc“ – erzeugt von werkzeuge/symbole_grafiken.py -->
+  <defs><linearGradient id="pc-gehaeuse" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4048"/><stop offset="1" stop-color="#16191c"/></linearGradient><linearGradient id="pc-schirm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24405f"/><stop offset="1" stop-color="#132235"/></linearGradient><linearGradient id="pc-fuss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a616a"/><stop offset="1" stop-color="#24282d"/></linearGradient><filter id="pc-weich" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.13"/></filter></defs>
+  <g transform="translate(24 24) scale(0.97) translate(-24 -24.2)">
+  <g transform="translate(1.23 1.85)" opacity="0.35" filter="url(#pc-weich)"><g fill="#000"><path d="M6.4 6 L41.6 6 Q44 6 44 8.4 L44 31.6 Q44 34 41.6 34 L6.4 34 Q4 34 4 31.6 L4 8.4 Q4 6 6.4 6 Z"/><path d="M20.6 33.6 L27.4 33.6 L28.4 39.4 L19.6 39.4 Z"/><path d="M12.6 39.6 Q12.6 38 14.4 38 L33.6 38 Q35.4 38 35.4 39.6 L35.4 42.4 L12.6 42.4 Z"/></g><g fill="none" stroke="#000" stroke-linecap="round"></g></g>
+  <g fill="#fff" stroke="#fff" stroke-width="3.69" stroke-linejoin="round"><path d="M6.4 6 L41.6 6 Q44 6 44 8.4 L44 31.6 Q44 34 41.6 34 L6.4 34 Q4 34 4 31.6 L4 8.4 Q4 6 6.4 6 Z"/><path d="M20.6 33.6 L27.4 33.6 L28.4 39.4 L19.6 39.4 Z"/><path d="M12.6 39.6 Q12.6 38 14.4 38 L33.6 38 Q35.4 38 35.4 39.6 L35.4 42.4 L12.6 42.4 Z"/></g>
+  <path d="M20.6 33.6 L27.4 33.6 L28.4 39.4 L19.6 39.4 Z" fill="url(#pc-fuss)"/>
+  <path d="M12.6 39.6 Q12.6 38 14.4 38 L33.6 38 Q35.4 38 35.4 39.6 L35.4 42.4 L12.6 42.4 Z" fill="url(#pc-fuss)"/>
+  <path d="M14 39.2 L34 39.2" stroke="#8a939c" stroke-width="0.7"/>
+  <path d="M6.4 6 L41.6 6 Q44 6 44 8.4 L44 31.6 Q44 34 41.6 34 L6.4 34 Q4 34 4 31.6 L4 8.4 Q4 6 6.4 6 Z" fill="url(#pc-gehaeuse)"/>
+  <rect x="6.6" y="8.6" width="34.8" height="22.2" rx="0.8" fill="url(#pc-schirm)"/>
+  <rect x="6.6" y="8.6" width="34.8" height="4.2" fill="#0d1826"/>
+  <rect x="8.4" y="9.6" width="5.6" height="2.2" rx="0.5" fill="#e53935"/>
+  <rect x="9" y="15" width="14.6" height="6.6" rx="1" fill="#e9eef4"/><rect x="24.4" y="15" width="14.6" height="6.6" rx="1" fill="#e9eef4"/><rect x="9" y="22.8" width="14.6" height="6.6" rx="1" fill="#e9eef4"/><rect x="24.4" y="22.8" width="14.6" height="6.6" rx="1" fill="#43a047"/>
+  <path d="M11 18.3 L15.4 18.3 M26.4 18.3 L31.4 18.3 M11 26.1 L16.4 26.1" stroke="#2f6db5" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M26.4 26.1 L33 26.1" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="41.4" cy="32.3" r="0.6" fill="#7cd67c"/>
+  <path d="M5 8.4 Q5 7 6.4 7 L20 7" stroke="#ffffff" stroke-width="0.6" opacity="0.25" fill="none"/>
+  </g>
+</svg>
